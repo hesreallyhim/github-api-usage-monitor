@@ -11,19 +11,20 @@
  *
  * Algorithm (per poll, per bucket):
  *   if bucket not initialized:
- *     initialize with current reset/used
+ *     initialize with current reset/used and high_water_used = used
  *   else if reset changed AND used < last_used (genuine window reset):
  *     windows_crossed += 1
  *     total_used += used (include post-reset usage)
  *     last_reset = reset
+ *     high_water_used = used
  *   else if reset changed AND used >= last_used (timestamp rotation, not a real reset):
- *     delta = used - last_used
- *     total_used += delta
+ *     total_used += max(0, used - high_water_used)
  *     last_reset = reset
+ *     high_water_used = max(high_water_used, used)
  *   else (same window):
- *     delta = used - last_used
- *     if delta < 0: anomaly (do not subtract)
- *     else: total_used += delta
+ *     if used < last_used: anomaly (do not subtract or lower the high-water mark)
+ *     else: total_used += max(0, used - high_water_used)
+ *     high_water_used = max(high_water_used, used)
  *   last_used = used
  */
 import type { ReducerState, BucketState, RateLimitSample, RateLimitResponse, RateLimitErrorKind } from './types';
