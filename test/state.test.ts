@@ -96,6 +96,34 @@ describe('writeState - temp file cleanup', () => {
     expect(fs.existsSync(tmpPath)).toBe(false);
   });
 
+  it('preserves the latest counter and high-water mark across a state round trip', async () => {
+    vi.resetModules();
+    const { writeState, readState } = await import('../src/state');
+    const { initBucket, updateBucket } = await import('../src/reducer');
+    const sample = { used: 100, remaining: 4900, limit: 5000, reset: 1000 };
+    const initial = initBucket(sample, 'ts0');
+    const dip = updateBucket(initial, { ...sample, used: 90, remaining: 4910 }, 'ts1');
+    const state = makeState({ buckets: { core: dip.bucket } });
+
+    expect(writeState(state).success).toBe(true);
+    const restored = readState();
+    expect(restored.success).toBe(true);
+    if (!restored.success) throw new Error(restored.error);
+
+    const bucket = restored.state.buckets['core'];
+    expect(bucket?.last_used).toBe(90);
+    expect(bucket?.high_water_used).toBe(100);
+    if (!bucket) throw new Error('Missing core bucket');
+
+    const rotation = updateBucket(
+      bucket,
+      { ...sample, used: 95, remaining: 4905, reset: 1060 },
+      'ts2',
+    );
+    expect(rotation.window_crossed).toBe(false);
+    expect(rotation.bucket.total_used).toBe(0);
+  });
+
   it('cleans up temp file on error during atomic rename simulation', async () => {
     // This test simulates a scenario where writeFileSync succeeds but
     // renameSync fails. We'll verify by checking that:
@@ -621,6 +649,23 @@ describe('isValidState - bucket validation', () => {
     });
 
     expect(isValidState(stateWithValidBucket)).toBe(true);
+  });
+
+  it.each([0, 100])('accepts an optional high-water mark of %s', (highWaterUsed): void => {
+    const state = makeState({
+      buckets: { core: { ...validBucket, high_water_used: highWaterUsed } },
+    });
+
+    expect(isValidState(state)).toBe(true);
+  });
+
+  it.each(['100', null])('rejects a nonnumeric high-water mark of %s', (highWaterUsed): void => {
+    const state = {
+      ...makeState(),
+      buckets: { core: { ...validBucket, high_water_used: highWaterUsed } },
+    };
+
+    expect(isValidState(state)).toBe(false);
   });
 });
 
