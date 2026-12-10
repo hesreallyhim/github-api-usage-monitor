@@ -201,6 +201,9 @@ function isValidBucketState(value: unknown): boolean {
       return false;
     }
   }
+  if (value['high_water_used'] !== undefined && typeof value['high_water_used'] !== 'number') {
+    return false;
+  }
   if (typeof value['last_seen_ts'] !== 'string') {
     return false;
   }

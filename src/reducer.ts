@@ -11,20 +11,21 @@
  *
  * Algorithm (per poll, per bucket):
  *   if bucket not initialized:
- *     initialize with current reset/used
+ *     initialize with current reset/used and high_water_used = used
  *   else if reset changed AND used < last_used (genuine window reset):
  *     windows_crossed += 1
  *     total_used += used (include post-reset usage)
  *     last_reset = reset
+ *     high_water_used = used
  *   else if reset changed AND used >= last_used (timestamp rotation, not a real reset):
- *     delta = used - last_used
- *     total_used += delta
+ *     total_used += max(0, used - high_water_used)
  *     last_reset = reset
+ *     high_water_used = max(high_water_used, used)
  *   else (same window):
- *     delta = used - last_used
- *     if delta < 0: anomaly (do not subtract or lower the high-water mark)
- *     else: total_used += delta
- *   last_used = max(last_used, used) within a window
+ *     if used < last_used: anomaly (do not subtract or lower the high-water mark)
+ *     else: total_used += max(0, used - high_water_used)
+ *     high_water_used = max(high_water_used, used)
+ *   last_used = used
  */
 
 import type {
@@ -47,6 +48,7 @@ export function initBucket(sample: RateLimitSample, timestamp: string): BucketSt
   return {
     last_reset: sample.reset,
     last_used: sample.used,
+    high_water_used: sample.used,
     total_used: 0, // First sample is baseline, not counted
     windows_crossed: 0,
     anomalies: 0,
@@ -88,6 +90,7 @@ export function updateBucket(
 ): UpdateResult {
   const resetChanged = sample.reset !== bucket.last_reset;
   const usedDecreased = sample.used < bucket.last_used;
+  const highWaterUsed = bucket.high_water_used ?? bucket.last_used;
 
   // Genuine window reset: reset timestamp changed AND used count dropped.
   // This means the rate-limit window actually rolled over and the counter reset.
@@ -96,6 +99,7 @@ export function updateBucket(
       bucket: {
         last_reset: sample.reset,
         last_used: sample.used,
+        high_water_used: sample.used,
         total_used: bucket.total_used + sample.used,
         windows_crossed: bucket.windows_crossed + 1,
         anomalies: bucket.anomalies,
@@ -115,11 +119,12 @@ export function updateBucket(
   // timestamps on unused buckets, or continued usage across a boundary).
   // Treat as a normal delta — update last_reset but don't count a crossing.
   if (resetChanged) {
-    const delta = sample.used - bucket.last_used;
+    const delta = Math.max(0, sample.used - highWaterUsed);
     return {
       bucket: {
         last_reset: sample.reset,
         last_used: sample.used,
+        high_water_used: Math.max(highWaterUsed, sample.used),
         total_used: bucket.total_used + delta,
         windows_crossed: bucket.windows_crossed,
         anomalies: bucket.anomalies,
@@ -136,17 +141,18 @@ export function updateBucket(
   }
 
   // Same window: calculate delta
-  const delta = sample.used - bucket.last_used;
+  const delta = Math.max(0, sample.used - highWaterUsed);
 
-  if (delta < 0) {
+  if (usedDecreased) {
     // Anomaly: used decreased without reset change
     return {
       bucket: {
         last_reset: bucket.last_reset,
+        last_used: sample.used,
         // GitHub documents that regional routing can make /rate_limit counters
         // temporarily move backwards. Keep the high-water mark so a later
         // rebound does not count already-observed usage a second time.
-        last_used: bucket.last_used,
+        high_water_used: highWaterUsed,
         total_used: bucket.total_used,
         windows_crossed: bucket.windows_crossed,
         anomalies: bucket.anomalies + 1,
@@ -167,6 +173,7 @@ export function updateBucket(
     bucket: {
       last_reset: bucket.last_reset,
       last_used: sample.used,
+      high_water_used: Math.max(highWaterUsed, sample.used),
       total_used: bucket.total_used + delta,
       windows_crossed: bucket.windows_crossed,
       anomalies: bucket.anomalies,
