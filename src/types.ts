@@ -44,6 +44,8 @@ export interface BucketState {
   last_reset: number;
   /** Last observed 'used' value */
   last_used: number;
+  /** Highest 'used' since the last genuine reset; older state falls back to last_used */
+  high_water_used?: number;
   /** Accumulated usage across the job duration */
   total_used: number;
   /** Number of times the reset boundary was crossed */

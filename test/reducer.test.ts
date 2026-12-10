@@ -84,6 +84,7 @@ describe('initBucket', () => {
 
     expect(bucket.total_used).toBe(0);
     expect(bucket.last_used).toBe(50);
+    expect(bucket.high_water_used).toBe(50);
     expect(bucket.last_reset).toBe(sample.reset);
     expect(bucket.windows_crossed).toBe(0);
     expect(bucket.anomalies).toBe(0);
@@ -181,13 +182,43 @@ describe('updateBucket - anomalies', () => {
     expect(result.bucket.anomalies).toBe(3);
   });
 
-  it('updates last_used even on anomaly', () => {
+  it('records the latest observation while preserving the high-water mark on anomaly', () => {
     const bucket = makeBucket({ last_used: 100 });
     const sample = makeSample({ used: 50, reset: bucket.last_reset });
 
     const result = updateBucket(bucket, sample, 'ts');
 
     expect(result.bucket.last_used).toBe(50);
+    expect(result.bucket.high_water_used).toBe(100);
+  });
+
+  it('counts only usage above the high-water mark after a regional counter rebound', () => {
+    let bucket = makeBucket({ last_used: 100, total_used: 50 });
+    const reset = bucket.last_reset;
+
+    let result = updateBucket(bucket, makeSample({ used: 90, reset }), 'ts1');
+    expect(result.anomaly).toBe(true);
+    expect(result.bucket.last_used).toBe(90);
+    expect(result.bucket.high_water_used).toBe(100);
+    bucket = result.bucket;
+
+    result = updateBucket(bucket, makeSample({ used: 105, reset }), 'ts2');
+    expect(result.delta).toBe(5);
+    expect(result.bucket.total_used).toBe(55);
+  });
+
+  it('counts only actual decreases while recovering below the high-water mark', () => {
+    let bucket = initBucket(makeSample({ used: 100 }), 'ts0');
+    const reset = bucket.last_reset;
+
+    for (const used of [90, 95, 85]) {
+      bucket = updateBucket(bucket, makeSample({ used, reset }), 'ts').bucket;
+    }
+
+    expect(bucket.anomalies).toBe(2);
+    expect(bucket.total_used).toBe(0);
+    expect(bucket.last_used).toBe(85);
+    expect(bucket.high_water_used).toBe(100);
   });
 });
 
@@ -234,6 +265,22 @@ describe('updateBucket - reset boundary', () => {
     const result = updateBucket(bucket, sample, 'ts');
 
     expect(result.bucket.last_used).toBe(10);
+    expect(result.bucket.high_water_used).toBe(10);
+  });
+
+  it('starts a new high-water mark after a counter dip followed by a genuine reset', () => {
+    const bucket = initBucket(makeSample({ used: 100, reset: 1000 }), 'ts0');
+    const dip = updateBucket(bucket, makeSample({ used: 90, reset: 1000 }), 'ts1');
+    const crossing = updateBucket(dip.bucket, makeSample({ used: 5, reset: 1060 }), 'ts2');
+
+    expect(crossing.window_crossed).toBe(true);
+    expect(crossing.delta).toBe(5);
+    expect(crossing.bucket.high_water_used).toBe(5);
+
+    const next = updateBucket(crossing.bucket, makeSample({ used: 7, reset: 1060 }), 'ts3');
+    expect(next.delta).toBe(2);
+    expect(next.bucket.total_used).toBe(7);
+    expect(next.bucket.windows_crossed).toBe(1);
   });
 });
 
@@ -492,6 +539,31 @@ describe('updateBucket - idle window expiry', () => {
     expect(result.delta).toBe(5);
     expect(result.window_crossed).toBe(false);
   });
+
+  it.each([
+    { used: 90, expectedDelta: 0 },
+    { used: 95, expectedDelta: 0 },
+    { used: 105, expectedDelta: 5 },
+  ])(
+    'handles a counter dip followed by timestamp rotation at used=$used',
+    ({ used, expectedDelta }) => {
+      const bucket = initBucket(makeSample({ used: 100, reset: 1000 }), 'ts0');
+      const dip = updateBucket(bucket, makeSample({ used: 90, reset: 1000 }), 'ts1');
+
+      const rotation = updateBucket(dip.bucket, makeSample({ used, reset: 1060 }), 'ts2');
+
+      expect(rotation.window_crossed).toBe(false);
+      expect(rotation.bucket.windows_crossed).toBe(0);
+      expect(rotation.delta).toBe(expectedDelta);
+      expect(rotation.bucket.total_used).toBe(expectedDelta);
+      expect(rotation.bucket.last_reset).toBe(1060);
+      expect(rotation.anomaly).toBe(false);
+
+      const rebound = updateBucket(rotation.bucket, makeSample({ used: 110, reset: 1060 }), 'ts3');
+      expect(rebound.bucket.total_used).toBe(10);
+      expect(rebound.bucket.windows_crossed).toBe(0);
+    },
+  );
 
   it('scenario 4: genuine crossing — used drops', () => {
     const bucket = makeBucket({
