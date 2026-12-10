@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.0](https://github.com/hesreallyhim/github-api-usage-monitor/compare/v2.1.0...v2.2.0) (2026-12-10)
+
+
+### Features
+
+* regional rate limit counters ([#228](https://github.com/hesreallyhim/github-api-usage-monitor/issues/228)) ([3a81419](https://github.com/hesreallyhim/github-api-usage-monitor/commit/3a814193fcdcc46317f515a6ca5c366f8a6b8413))
+
 ## [2.1.0](https://github.com/hesreallyhim/github-api-usage-monitor/compare/v2.0.2...v2.1.0) (2026-07-04)
 
 
