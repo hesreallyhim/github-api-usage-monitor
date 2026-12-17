@@ -1,9 +1,9 @@
-export const id = 835;
-export const ids = [835];
-export const modules = {
+export const __webpack_esm_id__ = 835;
+export const __webpack_esm_ids__ = [835];
+export const __webpack_esm_modules__ = {
 
-/***/ 87071:
-/***/ ((__unused_webpack_module, exports, __webpack_require__) => {
+/***/ 87071
+(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -545,10 +545,10 @@ class Builder {
 exports.Builder = Builder;
 
 
-/***/ }),
+/***/ },
 
-/***/ 84503:
-/***/ ((__unused_webpack_module, exports, __webpack_require__) => {
+/***/ 84503
+(__unused_webpack_module, exports, __webpack_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -809,10 +809,10 @@ class ByteBuffer {
 exports.ByteBuffer = ByteBuffer;
 
 
-/***/ }),
+/***/ },
 
-/***/ 32957:
-/***/ ((__unused_webpack_module, exports) => {
+/***/ 32957
+(__unused_webpack_module, exports) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -823,10 +823,10 @@ exports.FILE_IDENTIFIER_LENGTH = 4;
 exports.SIZE_PREFIX_LENGTH = 4;
 
 
-/***/ }),
+/***/ },
 
-/***/ 92631:
-/***/ ((__unused_webpack_module, exports) => {
+/***/ 92631
+(__unused_webpack_module, exports) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -838,10 +838,10 @@ var Encoding;
 })(Encoding || (exports.Encoding = Encoding = {}));
 
 
-/***/ }),
+/***/ },
 
-/***/ 96558:
-/***/ ((__unused_webpack_module, exports, __webpack_require__) => {
+/***/ 96558
+(__unused_webpack_module, exports, __webpack_require__) {
 
 var __webpack_unused_export__;
 
@@ -865,10 +865,10 @@ var encoding_js_1 = __webpack_require__(92631);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return encoding_js_1.Encoding; } });
 
 
-/***/ }),
+/***/ },
 
-/***/ 78321:
-/***/ ((__unused_webpack_module, exports) => {
+/***/ 78321
+(__unused_webpack_module, exports) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -879,10 +879,10 @@ exports.float64 = new Float64Array(exports.int32.buffer);
 exports.isLittleEndian = new Uint16Array(new Uint8Array([1, 0]).buffer)[0] === 1;
 
 
-/***/ }),
+/***/ },
 
-/***/ 61860:
-/***/ ((module) => {
+/***/ 61860
+(module) {
 
 /******************************************************************************
 Copyright (c) Microsoft Corporation.
@@ -1346,10 +1346,10 @@ var __rewriteRelativeImportExtension;
 0 && (0);
 
 
-/***/ }),
+/***/ },
 
-/***/ 91835:
-/***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) => {
+/***/ 91835
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 
 
 // EXPORTS
@@ -1360,8 +1360,9 @@ __webpack_require__.d(__webpack_exports__, {
 // UNUSED EXPORTS: AsyncByteQueue, AsyncByteStream, AsyncMessageReader, AsyncRecordBatchFileReader, AsyncRecordBatchStreamReader, Binary, BinaryBuilder, BinaryView, BinaryViewBuilder, Bool, BoolBuilder, BufferType, Builder, ByteStream, CompressionType, Data, DataType, DateBuilder, DateDay, DateDayBuilder, DateMillisecond, DateMillisecondBuilder, DateUnit, Date_, Decimal, DecimalBuilder, DenseUnion, DenseUnionBuilder, Dictionary, DictionaryBuilder, Duration, DurationBuilder, DurationMicrosecond, DurationMicrosecondBuilder, DurationMillisecond, DurationMillisecondBuilder, DurationNanosecond, DurationNanosecondBuilder, DurationSecond, DurationSecondBuilder, Field, FixedSizeBinary, FixedSizeBinaryBuilder, FixedSizeList, FixedSizeListBuilder, Float, Float16, Float16Builder, Float32, Float32Builder, Float64, Float64Builder, FloatBuilder, Int, Int16, Int16Builder, Int32, Int32Builder, Int64, Int64Builder, Int8, Int8Builder, IntBuilder, Interval, IntervalBuilder, IntervalDayTime, IntervalDayTimeBuilder, IntervalMonthDayNano, IntervalMonthDayNanoBuilder, IntervalUnit, IntervalYearMonth, IntervalYearMonthBuilder, JSONMessageReader, LargeBinary, LargeBinaryBuilder, LargeList, LargeListBuilder, LargeUtf8, LargeUtf8Builder, List, ListBuilder, MapBuilder, MapRow, Map_, Message, MessageHeader, MessageReader, MetadataVersion, Null, NullBuilder, Precision, RecordBatch, RecordBatchFileReader, RecordBatchFileWriter, RecordBatchJSONWriter, RecordBatchReader, RecordBatchStreamReader, RecordBatchStreamWriter, RecordBatchWriter, Schema, SparseUnion, SparseUnionBuilder, Struct, StructBuilder, StructRow, Table, Time, TimeBuilder, TimeMicrosecond, TimeMicrosecondBuilder, TimeMillisecond, TimeMillisecondBuilder, TimeNanosecond, TimeNanosecondBuilder, TimeSecond, TimeSecondBuilder, TimeUnit, Timestamp, TimestampBuilder, TimestampMicrosecond, TimestampMicrosecondBuilder, TimestampMillisecond, TimestampMillisecondBuilder, TimestampNanosecond, TimestampNanosecondBuilder, TimestampSecond, TimestampSecondBuilder, Type, Uint16, Uint16Builder, Uint32, Uint32Builder, Uint64, Uint64Builder, Uint8, Uint8Builder, Union, UnionBuilder, UnionMode, Utf8, Utf8Builder, Utf8View, Utf8ViewBuilder, Vector, Visitor, builderThroughAsyncIterable, builderThroughIterable, compressionRegistry, isArrowData, isArrowDataType, isArrowField, isArrowRecordBatch, isArrowSchema, isArrowTable, isArrowVector, makeBuilder, makeData, makeTable, makeVector, tableFromArrays, tableFromJSON, tableToIPC, util, vectorFromArray
 
 // EXTERNAL MODULE: ./node_modules/tslib/tslib.js
-var tslib_tslib = __webpack_require__(61860);
-;// CONCATENATED MODULE: ./node_modules/tslib/modules/index.js
+var tslib = __webpack_require__(61860);
+;// ./node_modules/tslib/modules/index.js
+/* unused harmony import specifier */ var modules_tslib;
 
 const {
     __extends,
@@ -1383,10 +1384,10 @@ const {
     __spread,
     __spreadArrays,
     __spreadArray,
-    __await: modules_await,
-    __asyncGenerator: modules_asyncGenerator,
+    __await,
+    __asyncGenerator,
     __asyncDelegator,
-    __asyncValues: modules_asyncValues,
+    __asyncValues,
     __makeTemplateObject,
     __importStar,
     __importDefault,
@@ -1396,11 +1397,11 @@ const {
     __addDisposableResource,
     __disposeResources,
     __rewriteRelativeImportExtension,
-} = tslib_tslib;
+} = tslib;
 
-/* harmony default export */ const modules = ((/* unused pure expression or super */ null && (tslib)));
+/* harmony default export */ const modules = ((/* unused pure expression or super */ null && (modules_tslib)));
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/utf8.mjs
+;// ./node_modules/apache-arrow/util/utf8.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -1426,7 +1427,7 @@ const encodeUtf8 = (value) => encoder.encode(value);
 
 //# sourceMappingURL=utf8.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/compat.mjs
+;// ./node_modules/apache-arrow/util/compat.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -1542,7 +1543,7 @@ const isFlatbuffersByteBuffer = (x) => {
 
 //# sourceMappingURL=compat.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/buffer.mjs
+;// ./node_modules/apache-arrow/util/buffer.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -1693,16 +1694,16 @@ function* toArrayBufferViewIterator(ArrayCtor, source) {
 /** @ignore */ const toUint8ClampedArrayIterator = (input) => toArrayBufferViewIterator(Uint8ClampedArray, input);
 /** @ignore */
 function toArrayBufferViewAsyncIterator(ArrayCtor, source) {
-    return modules_asyncGenerator(this, arguments, function* toArrayBufferViewAsyncIterator_1() {
+    return __asyncGenerator(this, arguments, function* toArrayBufferViewAsyncIterator_1() {
         // if a Promise, unwrap the Promise and iterate the resolved value
         if (isPromise(source)) {
-            return yield modules_await(yield modules_await(yield* __asyncDelegator(modules_asyncValues(toArrayBufferViewAsyncIterator(ArrayCtor, yield modules_await(source))))));
+            return yield __await(yield __await(yield* __asyncDelegator(__asyncValues(toArrayBufferViewAsyncIterator(ArrayCtor, yield __await(source))))));
         }
         // eslint-disable-next-line unicorn/consistent-function-scoping
-        const wrap = function (x) { return modules_asyncGenerator(this, arguments, function* () { yield yield modules_await(yield modules_await(x)); }); };
+        const wrap = function (x) { return __asyncGenerator(this, arguments, function* () { yield yield __await(yield __await(x)); }); };
         const emit = function (source) {
-            return modules_asyncGenerator(this, arguments, function* () {
-                yield modules_await(yield* __asyncDelegator(modules_asyncValues(pump((function* (it) {
+            return __asyncGenerator(this, arguments, function* () {
+                yield __await(yield* __asyncDelegator(__asyncValues(pump((function* (it) {
                     let r = null;
                     do {
                         r = it.next(yield r === null || r === void 0 ? void 0 : r.value);
@@ -1717,16 +1718,16 @@ function toArrayBufferViewAsyncIterator(ArrayCtor, source) {
                         : isIterable(source) ? emit(source) // If Iterable, wrap in an AsyncIterableIterator and compose the `next` values
                             : !isAsyncIterable(source) ? wrap(source) // If not an AsyncIterable, treat as a sentinel and wrap in an AsyncIterableIterator
                                 : source; // otherwise if AsyncIterable, use it
-        yield modules_await(// otherwise if AsyncIterable, use it
-        yield* __asyncDelegator(modules_asyncValues(pump((function (it) {
-            return modules_asyncGenerator(this, arguments, function* () {
+        yield __await(// otherwise if AsyncIterable, use it
+        yield* __asyncDelegator(__asyncValues(pump((function (it) {
+            return __asyncGenerator(this, arguments, function* () {
                 let r = null;
                 do {
-                    r = yield modules_await(it.next(yield yield modules_await(toArrayBufferView(ArrayCtor, r))));
+                    r = yield __await(it.next(yield yield __await(toArrayBufferView(ArrayCtor, r))));
                 } while (!r.done);
             });
         })(buffers[Symbol.asyncIterator]())))));
-        return yield modules_await(new ArrayCtor());
+        return yield __await(new ArrayCtor());
     });
 }
 /** @ignore */ const toInt8ArrayAsyncIterator = (input) => toArrayBufferViewAsyncIterator(Int8Array, input);
@@ -1769,7 +1770,7 @@ function compareArrayLike(a, b) {
 
 //# sourceMappingURL=buffer.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/adapters.mjs
+;// ./node_modules/apache-arrow/io/adapters.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -1858,7 +1859,7 @@ function* fromIterable(source) {
 }
 /** @ignore */
 function fromAsyncIterable(source) {
-    return modules_asyncGenerator(this, arguments, function* fromAsyncIterable_1() {
+    return __asyncGenerator(this, arguments, function* fromAsyncIterable_1() {
         let done, threw = false;
         let buffers = [], buffer;
         let cmd, size, bufferLength = 0;
@@ -1870,15 +1871,15 @@ function fromAsyncIterable(source) {
             return buffer;
         }
         // Yield so the caller can inject the read command before creating the source AsyncIterator
-        ({ cmd, size } = (yield yield modules_await((() => null)())) || { cmd: 'read', size: 0 });
+        ({ cmd, size } = (yield yield __await((() => null)())) || { cmd: 'read', size: 0 });
         // initialize the iterator
         const it = toUint8ArrayAsyncIterator(source)[Symbol.asyncIterator]();
         try {
             do {
                 // read the next value
                 ({ done, value: buffer } = Number.isNaN(size - bufferLength)
-                    ? yield modules_await(it.next())
-                    : yield modules_await(it.next(size - bufferLength)));
+                    ? yield __await(it.next())
+                    : yield __await(it.next(size - bufferLength)));
                 // if chunk is not null or empty, push it onto the queue
                 if (!done && buffer.byteLength > 0) {
                     buffers.push(buffer);
@@ -1887,19 +1888,19 @@ function fromAsyncIterable(source) {
                 // If we have enough bytes in our buffer, yield chunks until we don't
                 if (done || size <= bufferLength) {
                     do {
-                        ({ cmd, size } = yield yield modules_await(byteRange()));
+                        ({ cmd, size } = yield yield __await(byteRange()));
                     } while (size < bufferLength);
                 }
             } while (!done);
         }
         catch (e) {
             threw = true;
-            (typeof it.throw === 'function') && (yield modules_await(it.throw(e)));
+            (typeof it.throw === 'function') && (yield __await(it.throw(e)));
         }
         finally {
-            (threw === false) && (typeof it.return === 'function') && (yield modules_await(it.return(new Uint8Array(0))));
+            (threw === false) && (typeof it.return === 'function') && (yield __await(it.return(new Uint8Array(0))));
         }
-        return yield modules_await(null);
+        return yield __await(null);
     });
 }
 // All this manual Uint8Array chunk management can be avoided if/when engines
@@ -1907,7 +1908,7 @@ function fromAsyncIterable(source) {
 // https://github.com/domenic/proposal-arraybuffer-transfer
 /** @ignore */
 function fromDOMStream(source) {
-    return modules_asyncGenerator(this, arguments, function* fromDOMStream_1() {
+    return __asyncGenerator(this, arguments, function* fromDOMStream_1() {
         let done = false, threw = false;
         let buffers = [], buffer;
         let cmd, size, bufferLength = 0;
@@ -1919,15 +1920,15 @@ function fromDOMStream(source) {
             return buffer;
         }
         // Yield so the caller can inject the read command before we establish the ReadableStream lock
-        ({ cmd, size } = (yield yield modules_await((() => null)())) || { cmd: 'read', size: 0 });
+        ({ cmd, size } = (yield yield __await((() => null)())) || { cmd: 'read', size: 0 });
         // initialize the reader and lock the stream
         const it = new AdaptiveByteReader(source);
         try {
             do {
                 // read the next value
                 ({ done, value: buffer } = Number.isNaN(size - bufferLength)
-                    ? yield modules_await(it['read']())
-                    : yield modules_await(it['read'](size - bufferLength)));
+                    ? yield __await(it['read']())
+                    : yield __await(it['read'](size - bufferLength)));
                 // if chunk is not null or empty, push it onto the queue
                 if (!done && buffer.byteLength > 0) {
                     buffers.push(toUint8Array(buffer));
@@ -1936,20 +1937,20 @@ function fromDOMStream(source) {
                 // If we have enough bytes in our buffer, yield chunks until we don't
                 if (done || size <= bufferLength) {
                     do {
-                        ({ cmd, size } = yield yield modules_await(byteRange()));
+                        ({ cmd, size } = yield yield __await(byteRange()));
                     } while (size < bufferLength);
                 }
             } while (!done);
         }
         catch (e) {
             threw = true;
-            yield modules_await(it['cancel'](e));
+            yield __await(it['cancel'](e));
         }
         finally {
-            (threw === false) ? (yield modules_await(it['cancel']()))
+            (threw === false) ? (yield __await(it['cancel']()))
                 : source['locked'] && it.releaseLock();
         }
-        return yield modules_await(null);
+        return yield __await(null);
     });
 }
 /** @ignore */
@@ -2000,7 +2001,7 @@ const onEvent = (stream, event) => {
 };
 /** @ignore */
 function fromNodeStream(stream) {
-    return modules_asyncGenerator(this, arguments, function* fromNodeStream_1() {
+    return __asyncGenerator(this, arguments, function* fromNodeStream_1() {
         const events = [];
         let event = 'error';
         let done = false, err = null;
@@ -2015,11 +2016,11 @@ function fromNodeStream(stream) {
         }
         // Yield so the caller can inject the read command before we
         // add the listener for the source stream's 'readable' event.
-        ({ cmd, size } = (yield yield modules_await((() => null)())) || { cmd: 'read', size: 0 });
+        ({ cmd, size } = (yield yield __await((() => null)())) || { cmd: 'read', size: 0 });
         // ignore stdin if it's a TTY
         if (stream['isTTY']) {
-            yield yield modules_await(new Uint8Array(0));
-            return yield modules_await(null);
+            yield yield __await(new Uint8Array(0));
+            return yield __await(null);
         }
         try {
             // initialize the stream event handlers
@@ -2028,7 +2029,7 @@ function fromNodeStream(stream) {
             do {
                 events[2] = onEvent(stream, 'readable');
                 // wait on the first message event from the stream
-                [event, err] = yield modules_await(Promise.race(events.map((x) => x[2])));
+                [event, err] = yield __await(Promise.race(events.map((x) => x[2])));
                 // if the stream emitted an Error, rethrow it
                 if (event === 'error') {
                     break;
@@ -2057,15 +2058,15 @@ function fromNodeStream(stream) {
                 // If we have enough bytes in our buffer, yield chunks until we don't
                 if (done || size <= bufferLength) {
                     do {
-                        ({ cmd, size } = yield yield modules_await(byteRange()));
+                        ({ cmd, size } = yield yield __await(byteRange()));
                     } while (size < bufferLength);
                 }
             } while (!done);
         }
         finally {
-            yield modules_await(cleanup(events, event === 'error' ? err : null));
+            yield __await(cleanup(events, event === 'error' ? err : null));
         }
-        return yield modules_await(null);
+        return yield __await(null);
         function cleanup(events, err) {
             buffer = buffers = null;
             return new Promise((resolve, reject) => {
@@ -2093,7 +2094,7 @@ function fromNodeStream(stream) {
 
 //# sourceMappingURL=adapters.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/enum.mjs
+;// ./node_modules/apache-arrow/enum.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -2222,7 +2223,7 @@ var BufferType;
 
 //# sourceMappingURL=enum.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/pretty.mjs
+;// ./node_modules/apache-arrow/util/pretty.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -2271,7 +2272,7 @@ function valueToString(x) {
 
 //# sourceMappingURL=pretty.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/bigint.mjs
+;// ./node_modules/apache-arrow/util/bigint.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -2312,7 +2313,7 @@ function divideBigInts(number, divisor) {
 
 //# sourceMappingURL=bigint.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/bn.mjs
+;// ./node_modules/apache-arrow/util/bn.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -2495,7 +2496,7 @@ class BN {
 
 //# sourceMappingURL=bn.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/precision.mjs
+;// ./node_modules/apache-arrow/fb/precision.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 var Precision;
 (function (Precision) {
@@ -2506,7 +2507,7 @@ var Precision;
 
 //# sourceMappingURL=precision.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/time-unit.mjs
+;// ./node_modules/apache-arrow/fb/time-unit.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 var TimeUnit;
 (function (TimeUnit) {
@@ -2518,7 +2519,7 @@ var TimeUnit;
 
 //# sourceMappingURL=time-unit.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/date-unit.mjs
+;// ./node_modules/apache-arrow/fb/date-unit.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 var DateUnit;
 (function (DateUnit) {
@@ -2528,7 +2529,7 @@ var DateUnit;
 
 //# sourceMappingURL=date-unit.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/interval-unit.mjs
+;// ./node_modules/apache-arrow/fb/interval-unit.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 var IntervalUnit;
 (function (IntervalUnit) {
@@ -2539,7 +2540,7 @@ var IntervalUnit;
 
 //# sourceMappingURL=interval-unit.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/union-mode.mjs
+;// ./node_modules/apache-arrow/fb/union-mode.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 var UnionMode;
 (function (UnionMode) {
@@ -2549,7 +2550,7 @@ var UnionMode;
 
 //# sourceMappingURL=union-mode.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/type.mjs
+;// ./node_modules/apache-arrow/type.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -2575,7 +2576,7 @@ const kDataTypeSymbol = Symbol.for('apache-arrow/DataType');
  * An abstract base class for classes that encapsulate metadata about each of
  * the logical types that Arrow can represent.
  */
-class type_DataType {
+class DataType {
     /**
      * Check if an object is an instance of DataType.
      * This works across different instances of the Arrow library.
@@ -2614,31 +2615,31 @@ class type_DataType {
     /** @nocollapse */ static isFixedSizeList(x) { return (x === null || x === void 0 ? void 0 : x.typeId) === Type.FixedSizeList; }
     /** @nocollapse */ static isMap(x) { return (x === null || x === void 0 ? void 0 : x.typeId) === Type.Map; }
     /** @nocollapse */ static isDictionary(x) { return (x === null || x === void 0 ? void 0 : x.typeId) === Type.Dictionary; }
-    /** @nocollapse */ static isDenseUnion(x) { return type_DataType.isUnion(x) && x.mode === UnionMode.Dense; }
-    /** @nocollapse */ static isSparseUnion(x) { return type_DataType.isUnion(x) && x.mode === UnionMode.Sparse; }
+    /** @nocollapse */ static isDenseUnion(x) { return DataType.isUnion(x) && x.mode === UnionMode.Dense; }
+    /** @nocollapse */ static isSparseUnion(x) { return DataType.isUnion(x) && x.mode === UnionMode.Sparse; }
     constructor(typeId) {
         this.typeId = typeId;
     }
 }
 _a = Symbol.toStringTag;
-type_DataType[_a] = ((proto) => {
+DataType[_a] = ((proto) => {
     proto.children = null;
     proto.ArrayType = Array;
     proto.OffsetArrayType = Int32Array;
     proto[kDataTypeSymbol] = true;
     return proto[Symbol.toStringTag] = 'DataType';
-})(type_DataType.prototype);
+})(DataType.prototype);
 /** @ignore */
-class type_Null extends type_DataType {
+class Null extends DataType {
     constructor() {
         super(Type.Null);
     }
     toString() { return `Null`; }
 }
 _b = Symbol.toStringTag;
-type_Null[_b] = ((proto) => proto[Symbol.toStringTag] = 'Null')(type_Null.prototype);
+Null[_b] = ((proto) => proto[Symbol.toStringTag] = 'Null')(Null.prototype);
 /** @ignore */
-class Int_ extends type_DataType {
+class Int_ extends DataType {
     constructor(isSigned, bitWidth) {
         super(Type.Int);
         this.isSigned = isSigned;
@@ -2711,7 +2712,7 @@ Object.defineProperty(Uint16.prototype, 'ArrayType', { value: Uint16Array });
 Object.defineProperty(Uint32.prototype, 'ArrayType', { value: Uint32Array });
 Object.defineProperty(Uint64.prototype, 'ArrayType', { value: BigUint64Array });
 /** @ignore */
-class Float extends type_DataType {
+class Float extends DataType {
     constructor(precision) {
         super(Type.Float);
         this.precision = precision;
@@ -2748,101 +2749,101 @@ Object.defineProperty(Float16.prototype, 'ArrayType', { value: Uint16Array });
 Object.defineProperty(Float32.prototype, 'ArrayType', { value: Float32Array });
 Object.defineProperty(Float64.prototype, 'ArrayType', { value: Float64Array });
 /** @ignore */
-class type_Binary extends type_DataType {
+class Binary extends DataType {
     constructor() {
         super(Type.Binary);
     }
     toString() { return `Binary`; }
 }
 _e = Symbol.toStringTag;
-type_Binary[_e] = ((proto) => {
+Binary[_e] = ((proto) => {
     proto.ArrayType = Uint8Array;
     return proto[Symbol.toStringTag] = 'Binary';
-})(type_Binary.prototype);
+})(Binary.prototype);
 /** @ignore */
-class type_BinaryView extends type_DataType {
+class BinaryView extends DataType {
     constructor() {
         super(Type.BinaryView);
     }
     toString() { return `BinaryView`; }
 }
 _f = Symbol.toStringTag;
-type_BinaryView.ELEMENT_WIDTH = 16;
-type_BinaryView.INLINE_CAPACITY = 12;
-type_BinaryView.LENGTH_OFFSET = 0;
-type_BinaryView.INLINE_OFFSET = 4;
-type_BinaryView.BUFFER_INDEX_OFFSET = 8;
-type_BinaryView.BUFFER_OFFSET_OFFSET = 12;
-type_BinaryView[_f] = ((proto) => {
+BinaryView.ELEMENT_WIDTH = 16;
+BinaryView.INLINE_CAPACITY = 12;
+BinaryView.LENGTH_OFFSET = 0;
+BinaryView.INLINE_OFFSET = 4;
+BinaryView.BUFFER_INDEX_OFFSET = 8;
+BinaryView.BUFFER_OFFSET_OFFSET = 12;
+BinaryView[_f] = ((proto) => {
     proto.ArrayType = Uint8Array;
     return proto[Symbol.toStringTag] = 'BinaryView';
-})(type_BinaryView.prototype);
+})(BinaryView.prototype);
 /** @ignore */
-class type_LargeBinary extends type_DataType {
+class LargeBinary extends DataType {
     constructor() {
         super(Type.LargeBinary);
     }
     toString() { return `LargeBinary`; }
 }
 _g = Symbol.toStringTag;
-type_LargeBinary[_g] = ((proto) => {
+LargeBinary[_g] = ((proto) => {
     proto.ArrayType = Uint8Array;
     proto.OffsetArrayType = BigInt64Array;
     return proto[Symbol.toStringTag] = 'LargeBinary';
-})(type_LargeBinary.prototype);
+})(LargeBinary.prototype);
 /** @ignore */
-class type_Utf8 extends type_DataType {
+class Utf8 extends DataType {
     constructor() {
         super(Type.Utf8);
     }
     toString() { return `Utf8`; }
 }
 _h = Symbol.toStringTag;
-type_Utf8[_h] = ((proto) => {
+Utf8[_h] = ((proto) => {
     proto.ArrayType = Uint8Array;
     return proto[Symbol.toStringTag] = 'Utf8';
-})(type_Utf8.prototype);
+})(Utf8.prototype);
 /** @ignore */
-class type_Utf8View extends type_DataType {
+class Utf8View extends DataType {
     constructor() {
         super(Type.Utf8View);
     }
     toString() { return `Utf8View`; }
 }
 _j = Symbol.toStringTag;
-type_Utf8View.ELEMENT_WIDTH = type_BinaryView.ELEMENT_WIDTH;
-type_Utf8View.INLINE_CAPACITY = type_BinaryView.INLINE_CAPACITY;
-type_Utf8View[_j] = ((proto) => {
+Utf8View.ELEMENT_WIDTH = BinaryView.ELEMENT_WIDTH;
+Utf8View.INLINE_CAPACITY = BinaryView.INLINE_CAPACITY;
+Utf8View[_j] = ((proto) => {
     proto.ArrayType = Uint8Array;
     return proto[Symbol.toStringTag] = 'Utf8View';
-})(type_Utf8View.prototype);
+})(Utf8View.prototype);
 /** @ignore */
-class type_LargeUtf8 extends type_DataType {
+class LargeUtf8 extends DataType {
     constructor() {
         super(Type.LargeUtf8);
     }
     toString() { return `LargeUtf8`; }
 }
 _k = Symbol.toStringTag;
-type_LargeUtf8[_k] = ((proto) => {
+LargeUtf8[_k] = ((proto) => {
     proto.ArrayType = Uint8Array;
     proto.OffsetArrayType = BigInt64Array;
     return proto[Symbol.toStringTag] = 'LargeUtf8';
-})(type_LargeUtf8.prototype);
+})(LargeUtf8.prototype);
 /** @ignore */
-class type_Bool extends type_DataType {
+class Bool extends DataType {
     constructor() {
         super(Type.Bool);
     }
     toString() { return `Bool`; }
 }
 _l = Symbol.toStringTag;
-type_Bool[_l] = ((proto) => {
+Bool[_l] = ((proto) => {
     proto.ArrayType = Uint8Array;
     return proto[Symbol.toStringTag] = 'Bool';
-})(type_Bool.prototype);
+})(Bool.prototype);
 /** @ignore */
-class type_Decimal extends type_DataType {
+class Decimal extends DataType {
     constructor(scale, precision, bitWidth = 128) {
         super(Type.Decimal);
         this.scale = scale;
@@ -2852,14 +2853,14 @@ class type_Decimal extends type_DataType {
     toString() { return `Decimal[${this.precision}e${this.scale > 0 ? `+` : ``}${this.scale}]`; }
 }
 _m = Symbol.toStringTag;
-type_Decimal[_m] = ((proto) => {
+Decimal[_m] = ((proto) => {
     proto.scale = null;
     proto.precision = null;
     proto.ArrayType = Uint32Array;
     return proto[Symbol.toStringTag] = 'Decimal';
-})(type_Decimal.prototype);
+})(Decimal.prototype);
 /** @ignore */
-class Date_ extends type_DataType {
+class Date_ extends DataType {
     constructor(unit) {
         super(Type.Date);
         this.unit = unit;
@@ -2895,7 +2896,7 @@ class DateMillisecond extends Date_ {
     constructor() { super(DateUnit.MILLISECOND); }
 }
 /** @ignore */
-class Time_ extends type_DataType {
+class Time_ extends DataType {
     constructor(unit, bitWidth) {
         super(Type.Time);
         this.unit = unit;
@@ -2935,7 +2936,7 @@ class TimeNanosecond extends Time_ {
     constructor() { super(TimeUnit.NANOSECOND, 64); }
 }
 /** @ignore */
-class Timestamp_ extends type_DataType {
+class Timestamp_ extends DataType {
     constructor(unit, timezone) {
         super(Type.Timestamp);
         this.unit = unit;
@@ -2968,7 +2969,7 @@ class TimestampNanosecond extends Timestamp_ {
     constructor(timezone) { super(TimeUnit.NANOSECOND, timezone); }
 }
 /** @ignore */
-class Interval_ extends type_DataType {
+class Interval_ extends DataType {
     constructor(unit) {
         super(Type.Interval);
         this.unit = unit;
@@ -2995,7 +2996,7 @@ class IntervalMonthDayNano extends Interval_ {
     constructor() { super(IntervalUnit.MONTH_DAY_NANO); }
 }
 /** @ignore */
-class type_Duration extends type_DataType {
+class Duration extends DataType {
     constructor(unit) {
         super(Type.Duration);
         this.unit = unit;
@@ -3003,29 +3004,29 @@ class type_Duration extends type_DataType {
     toString() { return `Duration<${TimeUnit[this.unit]}>`; }
 }
 _s = Symbol.toStringTag;
-type_Duration[_s] = ((proto) => {
+Duration[_s] = ((proto) => {
     proto.unit = null;
     proto.ArrayType = BigInt64Array;
     return proto[Symbol.toStringTag] = 'Duration';
-})(type_Duration.prototype);
+})(Duration.prototype);
 /** @ignore */
-class DurationSecond extends type_Duration {
+class DurationSecond extends Duration {
     constructor() { super(TimeUnit.SECOND); }
 }
 /** @ignore */
-class DurationMillisecond extends type_Duration {
+class DurationMillisecond extends Duration {
     constructor() { super(TimeUnit.MILLISECOND); }
 }
 /** @ignore */
-class DurationMicrosecond extends type_Duration {
+class DurationMicrosecond extends Duration {
     constructor() { super(TimeUnit.MICROSECOND); }
 }
 /** @ignore */
-class DurationNanosecond extends type_Duration {
+class DurationNanosecond extends Duration {
     constructor() { super(TimeUnit.NANOSECOND); }
 }
 /** @ignore */
-class type_List extends type_DataType {
+class List extends DataType {
     constructor(child) {
         super(Type.List);
         this.children = [child];
@@ -3036,10 +3037,10 @@ class type_List extends type_DataType {
     get ArrayType() { return this.valueType.ArrayType; }
 }
 _t = Symbol.toStringTag;
-type_List[_t] = ((proto) => {
+List[_t] = ((proto) => {
     proto.children = null;
     return proto[Symbol.toStringTag] = 'List';
-})(type_List.prototype);
+})(List.prototype);
 /**
  * Like `List`, but with 64-bit value offsets — use this when a list column's
  * cumulative child-element count would exceed `List`'s 32-bit offset ceiling
@@ -3055,7 +3056,7 @@ type_List[_t] = ((proto) => {
  *
  * @ignore
  */
-class type_LargeList extends type_DataType {
+class LargeList extends DataType {
     constructor(child) {
         super(Type.LargeList);
         this.children = [child];
@@ -3066,13 +3067,13 @@ class type_LargeList extends type_DataType {
     get ArrayType() { return this.valueType.ArrayType; }
 }
 _u = Symbol.toStringTag;
-type_LargeList[_u] = ((proto) => {
+LargeList[_u] = ((proto) => {
     proto.children = null;
     proto.OffsetArrayType = BigInt64Array;
     return proto[Symbol.toStringTag] = 'LargeList';
-})(type_LargeList.prototype);
+})(LargeList.prototype);
 /** @ignore */
-class Struct extends type_DataType {
+class Struct extends DataType {
     constructor(children) {
         super(Type.Struct);
         this.children = children;
@@ -3085,7 +3086,7 @@ Struct[_v] = ((proto) => {
     return proto[Symbol.toStringTag] = 'Struct';
 })(Struct.prototype);
 /** @ignore */
-class Union_ extends type_DataType {
+class Union_ extends DataType {
     constructor(mode, typeIds, children) {
         super(Type.Union);
         this.mode = mode;
@@ -3120,7 +3121,7 @@ class SparseUnion extends Union_ {
     }
 }
 /** @ignore */
-class type_FixedSizeBinary extends type_DataType {
+class FixedSizeBinary extends DataType {
     constructor(byteWidth) {
         super(Type.FixedSizeBinary);
         this.byteWidth = byteWidth;
@@ -3128,13 +3129,13 @@ class type_FixedSizeBinary extends type_DataType {
     toString() { return `FixedSizeBinary[${this.byteWidth}]`; }
 }
 _x = Symbol.toStringTag;
-type_FixedSizeBinary[_x] = ((proto) => {
+FixedSizeBinary[_x] = ((proto) => {
     proto.byteWidth = null;
     proto.ArrayType = Uint8Array;
     return proto[Symbol.toStringTag] = 'FixedSizeBinary';
-})(type_FixedSizeBinary.prototype);
+})(FixedSizeBinary.prototype);
 /** @ignore */
-class type_FixedSizeList extends type_DataType {
+class FixedSizeList extends DataType {
     constructor(listSize, child) {
         super(Type.FixedSizeList);
         this.listSize = listSize;
@@ -3146,13 +3147,13 @@ class type_FixedSizeList extends type_DataType {
     toString() { return `FixedSizeList[${this.listSize}]<${this.valueType}>`; }
 }
 _y = Symbol.toStringTag;
-type_FixedSizeList[_y] = ((proto) => {
+FixedSizeList[_y] = ((proto) => {
     proto.children = null;
     proto.listSize = null;
     return proto[Symbol.toStringTag] = 'FixedSizeList';
-})(type_FixedSizeList.prototype);
+})(FixedSizeList.prototype);
 /** @ignore */
-class Map_ extends type_DataType {
+class Map_ extends DataType {
     constructor(entries, keysSorted = false) {
         var _1, _2, _3;
         super(Type.Map);
@@ -3188,7 +3189,7 @@ Map_[_z] = ((proto) => {
 /** @ignore */
 const getId = ((atomicDictionaryId) => () => ++atomicDictionaryId)(-1);
 /** @ignore */
-class Dictionary extends type_DataType {
+class Dictionary extends DataType {
     constructor(dictionary, indices, id, isOrdered) {
         super(Type.Dictionary);
         this.indices = indices;
@@ -3232,7 +3233,7 @@ function strideForType(type) {
 
 //# sourceMappingURL=type.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor.mjs
+;// ./node_modules/apache-arrow/visitor.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -3297,10 +3298,10 @@ function getVisitFn(visitor, node, throwIfNotFound = true) {
     if (typeof node === 'string' && (node in Type)) {
         return getVisitFnByTypeId(visitor, Type[node], throwIfNotFound);
     }
-    if (node && (node instanceof type_DataType)) {
+    if (node && (node instanceof DataType)) {
         return getVisitFnByTypeId(visitor, inferDType(node), throwIfNotFound);
     }
-    if ((node === null || node === void 0 ? void 0 : node.type) && (node.type instanceof type_DataType)) {
+    if ((node === null || node === void 0 ? void 0 : node.type) && (node.type instanceof DataType)) {
         return getVisitFnByTypeId(visitor, inferDType(node.type), throwIfNotFound);
     }
     return getVisitFnByTypeId(visitor, Type.NONE, throwIfNotFound);
@@ -3604,7 +3605,7 @@ Visitor.prototype.visitDurationNanosecond = null;
 
 //# sourceMappingURL=visitor.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/math.mjs
+;// ./node_modules/apache-arrow/util/math.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -3708,7 +3709,7 @@ function float64ToUint16(d) {
 
 //# sourceMappingURL=math.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor/set.mjs
+;// ./node_modules/apache-arrow/visitor/set.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -3800,7 +3801,7 @@ const setBinaryViewBytes = (data, index, bytes) => {
     if (!views) {
         throw new Error('BinaryView data is missing view buffer');
     }
-    const elementWidth = type_BinaryView.ELEMENT_WIDTH;
+    const elementWidth = BinaryView.ELEMENT_WIDTH;
     const viewOffset = index * elementWidth;
     const end = viewOffset + elementWidth;
     if (viewOffset < 0 || end > views.length) {
@@ -3809,21 +3810,21 @@ const setBinaryViewBytes = (data, index, bytes) => {
     views.fill(0, viewOffset, end);
     const view = new DataView(views.buffer, views.byteOffset + viewOffset, elementWidth);
     const length = bytes.length;
-    view.setInt32(type_BinaryView.LENGTH_OFFSET, length, true);
-    if (length <= type_BinaryView.INLINE_CAPACITY) {
-        views.set(bytes, viewOffset + type_BinaryView.INLINE_OFFSET);
+    view.setInt32(BinaryView.LENGTH_OFFSET, length, true);
+    if (length <= BinaryView.INLINE_CAPACITY) {
+        views.set(bytes, viewOffset + BinaryView.INLINE_OFFSET);
         return;
     }
     const prefix = ((_a = bytes[0]) !== null && _a !== void 0 ? _a : 0) |
         (((_b = bytes[1]) !== null && _b !== void 0 ? _b : 0) << 8) |
         (((_c = bytes[2]) !== null && _c !== void 0 ? _c : 0) << 16) |
         (((_d = bytes[3]) !== null && _d !== void 0 ? _d : 0) << 24);
-    view.setUint32(type_BinaryView.INLINE_OFFSET, prefix >>> 0, true);
+    view.setUint32(BinaryView.INLINE_OFFSET, prefix >>> 0, true);
     const buffers = ensureWritableVariadicBuffers(data);
     const copy = bytes.slice();
     const bufferIndex = buffers.push(copy) - 1;
-    view.setInt32(type_BinaryView.BUFFER_INDEX_OFFSET, bufferIndex, true);
-    view.setInt32(type_BinaryView.BUFFER_OFFSET_OFFSET, 0, true);
+    view.setInt32(BinaryView.BUFFER_INDEX_OFFSET, bufferIndex, true);
+    view.setInt32(BinaryView.BUFFER_OFFSET_OFFSET, 0, true);
 };
 /** @ignore */
 const setBinaryView = (data, index, value) => {
@@ -3920,7 +3921,7 @@ const setMap = (data, index, value) => {
 const setStruct = (data, index, value) => {
     const childSetters = data.type.children.map((f) => instance.getVisitFn(f.type));
     const set = value instanceof Map ? _setStructMapValue(index, value) :
-        value instanceof vector_Vector ? _setStructVectorValue(index, value) :
+        value instanceof Vector ? _setStructVectorValue(index, value) :
             Array.isArray(value) ? _setStructArrayValue(index, value) :
                 _setStructObjectValue(index, value);
     // eslint-disable-next-line unicorn/no-array-for-each
@@ -4057,7 +4058,7 @@ const instance = new SetVisitor();
 
 //# sourceMappingURL=set.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/row/struct.mjs
+;// ./node_modules/apache-arrow/row/struct.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -4181,7 +4182,7 @@ const structRowProxyHandler = new StructRowProxyHandler();
 
 //# sourceMappingURL=struct.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor/get.mjs
+;// ./node_modules/apache-arrow/visitor/get.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -4352,7 +4353,7 @@ const getList = (data, index) => {
     const end = bigIntToNumber(valueOffsets[index * stride + 1]);
     const child = children[0];
     const slice = child.slice(begin, end - begin);
-    return new vector_Vector([slice]);
+    return new Vector([slice]);
 };
 /** @ignore */
 const getMap = (data, index) => {
@@ -4431,7 +4432,7 @@ const getFixedSizeList = (data, index) => {
     const { stride, children } = data;
     const child = children[0];
     const slice = child.slice(index * stride, stride);
-    return new vector_Vector([slice]);
+    return new Vector([slice]);
 };
 GetVisitor.prototype.visitNull = wrapGet(getNull);
 GetVisitor.prototype.visitBool = wrapGet(getBool);
@@ -4492,7 +4493,7 @@ const get_instance = new GetVisitor();
 
 //# sourceMappingURL=get.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/row/map.mjs
+;// ./node_modules/apache-arrow/row/map.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -4519,7 +4520,7 @@ const get_instance = new GetVisitor();
 /** @ignore */ const _kKeysAsStrings = Symbol.for('_kKeysAsStrings');
 class MapRow {
     constructor(slice) {
-        this[kKeys] = new vector_Vector([slice.children[0]]).memoize();
+        this[kKeys] = new Vector([slice.children[0]]).memoize();
         this[kVals] = slice.children[1];
         return new Proxy(this, new MapRowProxyHandler());
     }
@@ -4624,7 +4625,7 @@ Object.defineProperties(MapRow.prototype, {
 
 //# sourceMappingURL=map.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/vector.mjs
+;// ./node_modules/apache-arrow/util/vector.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -4696,7 +4697,7 @@ function createElementComparator(search) {
         return createArrayLikeComparator(search);
     }
     // Compare Vectors
-    if (search instanceof vector_Vector) {
+    if (search instanceof Vector) {
         return createVectorComparator(search);
     }
     return createObjectComparator(search, true);
@@ -4755,7 +4756,7 @@ function createSubElementsComparator(comparators, keys) {
             case undefined: // support `Object.create(null)` objects
                 return compareObject(comparators, rhs, keys || Object.keys(rhs));
         }
-        return rhs instanceof vector_Vector ? compareVector(comparators, rhs) : false;
+        return rhs instanceof Vector ? compareVector(comparators, rhs) : false;
     };
 }
 function compareArray(comparators, arr) {
@@ -4807,7 +4808,7 @@ function compareObject(comparators, obj, keys) {
 
 //# sourceMappingURL=vector.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/bit.mjs
+;// ./node_modules/apache-arrow/util/bit.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -4957,7 +4958,7 @@ function popcnt_uint32(uint32) {
 
 //# sourceMappingURL=bit.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/data.mjs
+;// ./node_modules/apache-arrow/data.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -4984,7 +4985,7 @@ const kDataSymbol = Symbol.for('apache-arrow/Data');
 /**
  * Data structure underlying {@link Vector}s. Use the convenience method {@link makeData}.
  */
-class data_Data {
+class Data {
     /**
      * Check if an object is an instance of Data.
      * This works across different instances of the Arrow library.
@@ -5000,10 +5001,10 @@ class data_Data {
     get nullable() {
         if (this._nullCount !== 0) {
             const { type } = this;
-            if (type_DataType.isSparseUnion(type)) {
+            if (DataType.isSparseUnion(type)) {
                 return this.children.some((child) => child.nullable);
             }
-            else if (type_DataType.isDenseUnion(type)) {
+            else if (DataType.isDenseUnion(type)) {
                 return this.children.some((child) => child.nullable);
             }
             return this.nullBitmap && this.nullBitmap.byteLength > 0;
@@ -5021,7 +5022,7 @@ class data_Data {
         return this.children.reduce((byteLength, child) => byteLength + child.byteLength, byteLength);
     }
     get nullCount() {
-        if (type_DataType.isUnion(this.type)) {
+        if (DataType.isUnion(this.type)) {
             return this.children.reduce((nullCount, child) => nullCount + child.nullCount, 0);
         }
         let nullCount = this._nullCount;
@@ -5043,7 +5044,7 @@ class data_Data {
         this.length = Math.floor(Math.max(length || 0, 0));
         this._nullCount = Math.floor(Math.max(nullCount || 0, -1));
         let buffer;
-        if (buffers instanceof data_Data) {
+        if (buffers instanceof Data) {
             this.stride = buffers.stride;
             this.values = buffers.values;
             this.typeIds = buffers.typeIds;
@@ -5065,7 +5066,7 @@ class data_Data {
     }
     getValid(index) {
         const { type } = this;
-        if (type_DataType.isUnion(type)) {
+        if (DataType.isUnion(type)) {
             const union = type;
             const typeId = this.typeIds[index];
             const childIndex = union.typeIdToChildIndex[typeId];
@@ -5086,7 +5087,7 @@ class data_Data {
     setValid(index, value) {
         let prev;
         const { type } = this;
-        if (type_DataType.isUnion(type)) {
+        if (DataType.isUnion(type)) {
             const union = type;
             const typeId = this.typeIds[index];
             const childIndex = union.typeIdToChildIndex[typeId];
@@ -5127,7 +5128,7 @@ class data_Data {
         return value;
     }
     clone(type = this.type, offset = this.offset, length = this.length, nullCount = this._nullCount, buffers = this, children = this.children, variadicBuffers = this.variadicBuffers) {
-        return new data_Data(type, offset, length, nullCount, buffers, children, this.dictionary, variadicBuffers);
+        return new Data(type, offset, length, nullCount, buffers, children, this.dictionary, variadicBuffers);
     }
     slice(offset, length) {
         const { stride, typeId, children } = this;
@@ -5163,8 +5164,8 @@ class data_Data {
         const { buffers } = this;
         // If typeIds exist, slice the typeIds buffer
         (arr = buffers[BufferType.TYPE]) && (buffers[BufferType.TYPE] = arr.subarray(offset, offset + length));
-        if (type_DataType.isBinaryView(this.type) || type_DataType.isUtf8View(this.type)) {
-            const width = type_BinaryView.ELEMENT_WIDTH;
+        if (DataType.isBinaryView(this.type) || DataType.isUtf8View(this.type)) {
+            const width = BinaryView.ELEMENT_WIDTH;
             (arr = buffers[BufferType.DATA]) && (buffers[BufferType.DATA] = arr.subarray(offset * width, (offset + length) * width));
         }
         else {
@@ -5179,12 +5180,12 @@ class data_Data {
         return children.map((child) => child.slice(offset, length));
     }
 }
-data_Data.prototype.children = Object.freeze([]);
-data_Data.prototype[kDataSymbol] = true;
-Object.defineProperty(data_Data, Symbol.hasInstance, {
+Data.prototype.children = Object.freeze([]);
+Data.prototype[kDataSymbol] = true;
+Object.defineProperty(Data, Symbol.hasInstance, {
     value: function isDataInstance(instance) {
         return Function.prototype[Symbol.hasInstance].call(this, instance)
-            || (this === data_Data && data_Data.isData(instance));
+            || (this === Data && Data.isData(instance));
     },
 });
 
@@ -5196,28 +5197,28 @@ class MakeDataVisitor extends Visitor {
     }
     visitNull(props) {
         const { ['type']: type, ['offset']: offset = 0, ['length']: length = 0, } = props;
-        return new data_Data(type, offset, length, length);
+        return new Data(type, offset, length, length);
     }
     visitBool(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const data = toArrayBufferView(type.ArrayType, props['data']);
         const { ['length']: length = data.length >> 3, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0, } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
     }
     visitInt(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const data = toArrayBufferView(type.ArrayType, props['data']);
         const { ['length']: length = data.length, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0, } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
     }
     visitFloat(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const data = toArrayBufferView(type.ArrayType, props['data']);
         const { ['length']: length = data.length, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0, } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
     }
     visitUtf8(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
@@ -5225,7 +5226,7 @@ class MakeDataVisitor extends Visitor {
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const valueOffsets = toInt32Array(props['valueOffsets']);
         const { ['length']: length = valueOffsets.length - 1, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0 } = props;
-        return new data_Data(type, offset, length, nullCount, [valueOffsets, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [valueOffsets, data, nullBitmap]);
     }
     visitUtf8View(props) {
         var _a;
@@ -5233,9 +5234,9 @@ class MakeDataVisitor extends Visitor {
         const views = toArrayBufferView(type.ArrayType, props['views']);
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const variadicBuffers = (props['variadicBuffers'] || []).map((buffer) => toUint8Array(buffer));
-        const length = (_a = props['length']) !== null && _a !== void 0 ? _a : Math.trunc(views.length / type_Utf8View.ELEMENT_WIDTH);
+        const length = (_a = props['length']) !== null && _a !== void 0 ? _a : Math.trunc(views.length / Utf8View.ELEMENT_WIDTH);
         const nullCount = props['nullBitmap'] ? -1 : 0;
-        return new data_Data(type, offset, length, nullCount, [undefined, views, nullBitmap], [], undefined, variadicBuffers);
+        return new Data(type, offset, length, nullCount, [undefined, views, nullBitmap], [], undefined, variadicBuffers);
     }
     visitLargeUtf8(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
@@ -5243,7 +5244,7 @@ class MakeDataVisitor extends Visitor {
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const valueOffsets = toBigInt64Array(props['valueOffsets']);
         const { ['length']: length = valueOffsets.length - 1, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0 } = props;
-        return new data_Data(type, offset, length, nullCount, [valueOffsets, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [valueOffsets, data, nullBitmap]);
     }
     visitBinary(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
@@ -5251,7 +5252,7 @@ class MakeDataVisitor extends Visitor {
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const valueOffsets = toInt32Array(props['valueOffsets']);
         const { ['length']: length = valueOffsets.length - 1, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0 } = props;
-        return new data_Data(type, offset, length, nullCount, [valueOffsets, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [valueOffsets, data, nullBitmap]);
     }
     visitBinaryView(props) {
         var _a;
@@ -5259,9 +5260,9 @@ class MakeDataVisitor extends Visitor {
         const views = toArrayBufferView(type.ArrayType, props['views']);
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const variadicBuffers = (props['variadicBuffers'] || []).map((buffer) => toUint8Array(buffer));
-        const length = (_a = props['length']) !== null && _a !== void 0 ? _a : Math.trunc(views.length / type_BinaryView.ELEMENT_WIDTH);
+        const length = (_a = props['length']) !== null && _a !== void 0 ? _a : Math.trunc(views.length / BinaryView.ELEMENT_WIDTH);
         const nullCount = props['nullBitmap'] ? -1 : 0;
-        return new data_Data(type, offset, length, nullCount, [undefined, views, nullBitmap], [], undefined, variadicBuffers);
+        return new Data(type, offset, length, nullCount, [undefined, views, nullBitmap], [], undefined, variadicBuffers);
     }
     visitLargeBinary(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
@@ -5269,117 +5270,117 @@ class MakeDataVisitor extends Visitor {
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const valueOffsets = toBigInt64Array(props['valueOffsets']);
         const { ['length']: length = valueOffsets.length - 1, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0 } = props;
-        return new data_Data(type, offset, length, nullCount, [valueOffsets, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [valueOffsets, data, nullBitmap]);
     }
     visitFixedSizeBinary(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const data = toArrayBufferView(type.ArrayType, props['data']);
         const { ['length']: length = data.length / strideForType(type), ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0, } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
     }
     visitDate(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const data = toArrayBufferView(type.ArrayType, props['data']);
         const { ['length']: length = data.length / strideForType(type), ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0, } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
     }
     visitTimestamp(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const data = toArrayBufferView(type.ArrayType, props['data']);
         const { ['length']: length = data.length / strideForType(type), ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0, } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
     }
     visitTime(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const data = toArrayBufferView(type.ArrayType, props['data']);
         const { ['length']: length = data.length / strideForType(type), ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0, } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
     }
     visitDecimal(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const data = toArrayBufferView(type.ArrayType, props['data']);
         const { ['length']: length = data.length / strideForType(type), ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0, } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
     }
     visitList(props) {
         const { ['type']: type, ['offset']: offset = 0, ['child']: child } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const valueOffsets = toInt32Array(props['valueOffsets']);
         const { ['length']: length = valueOffsets.length - 1, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0 } = props;
-        return new data_Data(type, offset, length, nullCount, [valueOffsets, undefined, nullBitmap], [child]);
+        return new Data(type, offset, length, nullCount, [valueOffsets, undefined, nullBitmap], [child]);
     }
     visitLargeList(props) {
         const { ['type']: type, ['offset']: offset = 0, ['child']: child } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const valueOffsets = toBigInt64Array(props['valueOffsets']);
         const { ['length']: length = valueOffsets.length - 1, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0 } = props;
-        return new data_Data(type, offset, length, nullCount, [valueOffsets, undefined, nullBitmap], [child]);
+        return new Data(type, offset, length, nullCount, [valueOffsets, undefined, nullBitmap], [child]);
     }
     visitStruct(props) {
         const { ['type']: type, ['offset']: offset = 0, ['children']: children = [] } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const { length = children.reduce((len, { length }) => Math.max(len, length), 0), nullCount = props['nullBitmap'] ? -1 : 0 } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, undefined, nullBitmap], children);
+        return new Data(type, offset, length, nullCount, [undefined, undefined, nullBitmap], children);
     }
     visitUnion(props) {
         const { ['type']: type, ['offset']: offset = 0, ['children']: children = [] } = props;
         const typeIds = toArrayBufferView(type.ArrayType, props['typeIds']);
         const { ['length']: length = typeIds.length, ['nullCount']: nullCount = -1, } = props;
-        if (type_DataType.isSparseUnion(type)) {
-            return new data_Data(type, offset, length, nullCount, [undefined, undefined, undefined, typeIds], children);
+        if (DataType.isSparseUnion(type)) {
+            return new Data(type, offset, length, nullCount, [undefined, undefined, undefined, typeIds], children);
         }
         const valueOffsets = toInt32Array(props['valueOffsets']);
-        return new data_Data(type, offset, length, nullCount, [valueOffsets, undefined, undefined, typeIds], children);
+        return new Data(type, offset, length, nullCount, [valueOffsets, undefined, undefined, typeIds], children);
     }
     visitDictionary(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const data = toArrayBufferView(type.indices.ArrayType, props['data']);
-        const { ['dictionary']: dictionary = new vector_Vector([new MakeDataVisitor().visit({ type: type.dictionary })]) } = props;
+        const { ['dictionary']: dictionary = new Vector([new MakeDataVisitor().visit({ type: type.dictionary })]) } = props;
         const { ['length']: length = data.length, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0 } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, data, nullBitmap], [], dictionary);
+        return new Data(type, offset, length, nullCount, [undefined, data, nullBitmap], [], dictionary);
     }
     visitInterval(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const data = toArrayBufferView(type.ArrayType, props['data']);
         const { ['length']: length = data.length / strideForType(type), ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0, } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
     }
     visitDuration(props) {
         const { ['type']: type, ['offset']: offset = 0 } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const data = toArrayBufferView(type.ArrayType, props['data']);
         const { ['length']: length = data.length, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0, } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
+        return new Data(type, offset, length, nullCount, [undefined, data, nullBitmap]);
     }
     visitFixedSizeList(props) {
         const { ['type']: type, ['offset']: offset = 0, ['child']: child = new MakeDataVisitor().visit({ type: type.valueType }) } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const { ['length']: length = child.length / strideForType(type), ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0 } = props;
-        return new data_Data(type, offset, length, nullCount, [undefined, undefined, nullBitmap], [child]);
+        return new Data(type, offset, length, nullCount, [undefined, undefined, nullBitmap], [child]);
     }
     visitMap(props) {
         const { ['type']: type, ['offset']: offset = 0, ['child']: child = new MakeDataVisitor().visit({ type: type.childType }) } = props;
         const nullBitmap = toUint8Array(props['nullBitmap']);
         const valueOffsets = toInt32Array(props['valueOffsets']);
         const { ['length']: length = valueOffsets.length - 1, ['nullCount']: nullCount = props['nullBitmap'] ? -1 : 0, } = props;
-        return new data_Data(type, offset, length, nullCount, [valueOffsets, undefined, nullBitmap], [child]);
+        return new Data(type, offset, length, nullCount, [valueOffsets, undefined, nullBitmap], [child]);
     }
 }
 const makeDataVisitor = new MakeDataVisitor();
-function data_makeData(props) {
+function makeData(props) {
     return makeDataVisitor.visit(props);
 }
 
 //# sourceMappingURL=data.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/chunk.mjs
+;// ./node_modules/apache-arrow/util/chunk.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -5528,7 +5529,7 @@ function wrapChunkedIndexOf(indexOf) {
 
 //# sourceMappingURL=chunk.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor/indexof.mjs
+;// ./node_modules/apache-arrow/visitor/indexof.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -5674,7 +5675,7 @@ const indexof_instance = new IndexOfVisitor();
 
 //# sourceMappingURL=indexof.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor/iterator.mjs
+;// ./node_modules/apache-arrow/visitor/iterator.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -5705,9 +5706,9 @@ function vectorIterator(vector) {
     if (vector.nullCount === 0 && vector.stride === 1 && (
     // Don't defer to native iterator for timestamps since Numbers are expected
     // (DataType.isTimestamp(type)) && type.unit === TimeUnit.MILLISECOND ||
-    (type_DataType.isInt(type) && type.bitWidth !== 64) ||
-        (type_DataType.isTime(type) && type.bitWidth !== 64) ||
-        (type_DataType.isFloat(type) && type.precision !== Precision.HALF))) {
+    (DataType.isInt(type) && type.bitWidth !== 64) ||
+        (DataType.isTime(type) && type.bitWidth !== 64) ||
+        (DataType.isFloat(type) && type.precision !== Precision.HALF))) {
         return new ChunkedIterator(vector.data.length, (chunkIndex) => {
             const data = vector.data[chunkIndex];
             return data.values.subarray(0, data.length)[Symbol.iterator]();
@@ -5800,7 +5801,11 @@ const iterator_instance = new IteratorVisitor();
 
 //# sourceMappingURL=iterator.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/vector.mjs
+;// ./node_modules/apache-arrow/vector.mjs
+/* unused harmony import specifier */ var vector_DataType;
+/* unused harmony import specifier */ var vector_Data;
+/* unused harmony import specifier */ var vector_makeData;
+/* unused harmony import specifier */ var dtypes;
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -5834,7 +5839,7 @@ const vectorPrototypesByTypeId = {};
 /**
  * Array-like data structure. Use the convenience method {@link makeVector} and {@link vectorFromArray} to create vectors.
  */
-class vector_Vector {
+class Vector {
     /**
      * Check if an object is an instance of Vector.
      * This works across different instances of the Arrow library.
@@ -5844,10 +5849,10 @@ class vector_Vector {
     }
     constructor(input) {
         var _b, _c, _d;
-        const data = input[0] instanceof vector_Vector
+        const data = input[0] instanceof Vector
             ? input.flatMap(x => x.data)
             : input;
-        if (data.length === 0 || data.some((x) => !(x instanceof data_Data))) {
+        if (data.length === 0 || data.some((x) => !(x instanceof Data))) {
             throw new TypeError('Vector constructor expects an Array of Data instances.');
         }
         const type = (_b = data[0]) === null || _b === void 0 ? void 0 : _b.type;
@@ -5958,7 +5963,7 @@ class vector_Vector {
      * @param others Additional Vectors to add to the end of this Vector.
      */
     concat(...others) {
-        return new vector_Vector(this.data.concat(others.flatMap((x) => x.data).flat(Number.POSITIVE_INFINITY)));
+        return new Vector(this.data.concat(others.flatMap((x) => x.data).flat(Number.POSITIVE_INFINITY)));
     }
     /**
      * Return a zero-copy sub-section of this Vector.
@@ -5966,7 +5971,7 @@ class vector_Vector {
      * @param end The end of the specified portion of the Vector. This is exclusive of the element at the index 'end'.
      */
     slice(begin, end) {
-        return new vector_Vector(clampRange(this, begin, end, ({ data, _offsets }, begin, end) => sliceChunks(data, _offsets, begin, end)));
+        return new Vector(clampRange(this, begin, end, ({ data, _offsets }, begin, end) => sliceChunks(data, _offsets, begin, end)));
     }
     toJSON() { return [...this]; }
     /**
@@ -6024,12 +6029,12 @@ class vector_Vector {
      */
     getChildAt(index) {
         if (index > -1 && index < this.numChildren) {
-            return new vector_Vector(this.data.map(({ children }) => children[index]));
+            return new Vector(this.data.map(({ children }) => children[index]));
         }
         return null;
     }
     get isMemoized() {
-        if (type_DataType.isDictionary(this.type)) {
+        if (DataType.isDictionary(this.type)) {
             return this.data[0].dictionary.isMemoized;
         }
         return false;
@@ -6046,14 +6051,14 @@ class vector_Vector {
      * @returns A new vector that memoizes calls to {@link get}.
      */
     memoize() {
-        if (type_DataType.isDictionary(this.type)) {
+        if (DataType.isDictionary(this.type)) {
             const dictionary = new MemoizedVector(this.data[0].dictionary);
             const newData = this.data.map((data) => {
                 const cloned = data.clone();
                 cloned.dictionary = dictionary;
                 return cloned;
             });
-            return new vector_Vector(newData);
+            return new Vector(newData);
         }
         return new MemoizedVector(this);
     }
@@ -6064,14 +6069,14 @@ class vector_Vector {
      * @returns A new vector without memoization.
      */
     unmemoize() {
-        if (type_DataType.isDictionary(this.type) && this.isMemoized) {
+        if (DataType.isDictionary(this.type) && this.isMemoized) {
             const dictionary = this.data[0].dictionary.unmemoize();
             const newData = this.data.map((data) => {
                 const newData = data.clone();
                 newData.dictionary = dictionary;
                 return newData;
             });
-            return new vector_Vector(newData);
+            return new Vector(newData);
         }
         return this;
     }
@@ -6079,8 +6084,8 @@ class vector_Vector {
 vector_a = Symbol.toStringTag;
 // Initialize this static property via an IIFE so bundlers don't tree-shake
 // out this logic, but also so we're still compliant with `"sideEffects": false`
-vector_Vector[vector_a] = ((proto) => {
-    proto.type = type_DataType.prototype;
+Vector[vector_a] = ((proto) => {
+    proto.type = DataType.prototype;
     proto.data = [];
     proto.length = 0;
     proto.stride = 1;
@@ -6104,14 +6109,14 @@ vector_Vector[vector_a] = ((proto) => {
         });
     }
     return 'Vector';
-})(vector_Vector.prototype);
-Object.defineProperty(vector_Vector, Symbol.hasInstance, {
+})(Vector.prototype);
+Object.defineProperty(Vector, Symbol.hasInstance, {
     value: function isVectorInstance(instance) {
         return Function.prototype[Symbol.hasInstance].call(this, instance)
-            || (this === vector_Vector && vector_Vector.isVector(instance));
+            || (this === Vector && Vector.isVector(instance));
     },
 });
-class MemoizedVector extends vector_Vector {
+class MemoizedVector extends Vector {
     constructor(vector) {
         super(vector.data);
         const get = this.get;
@@ -6140,7 +6145,7 @@ class MemoizedVector extends vector_Vector {
         });
         Object.defineProperty(this, 'isMemoized', { value: true });
         Object.defineProperty(this, 'unmemoize', {
-            value: () => new vector_Vector(this.data)
+            value: () => new Vector(this.data)
         });
         Object.defineProperty(this, 'memoize', {
             value: () => this
@@ -6148,19 +6153,19 @@ class MemoizedVector extends vector_Vector {
     }
 }
 
-function vector_makeVector(init) {
+function makeVector(init) {
     if (init) {
-        if (init instanceof Data) {
-            return new vector_Vector([init]);
+        if (init instanceof vector_Data) {
+            return new Vector([init]);
         }
-        if (init instanceof vector_Vector) {
-            return new vector_Vector(init.data);
+        if (init instanceof Vector) {
+            return new Vector(init.data);
         }
-        if (init.type instanceof DataType) {
-            return new vector_Vector([makeData(init)]);
+        if (init.type instanceof vector_DataType) {
+            return new Vector([vector_makeData(init)]);
         }
         if (Array.isArray(init)) {
-            return new vector_Vector(init.flatMap(v => unwrapInputs(v)));
+            return new Vector(init.flatMap(v => unwrapInputs(v)));
         }
         if (ArrayBuffer.isView(init)) {
             if (init instanceof DataView) {
@@ -6168,34 +6173,34 @@ function vector_makeVector(init) {
             }
             const props = { offset: 0, length: init.length, nullCount: -1, data: init };
             if (init instanceof Int8Array) {
-                return new vector_Vector([makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Int8 }))]);
+                return new Vector([vector_makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Int8 }))]);
             }
             if (init instanceof Int16Array) {
-                return new vector_Vector([makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Int16 }))]);
+                return new Vector([vector_makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Int16 }))]);
             }
             if (init instanceof Int32Array) {
-                return new vector_Vector([makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Int32 }))]);
+                return new Vector([vector_makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Int32 }))]);
             }
             if (init instanceof BigInt64Array) {
-                return new vector_Vector([makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Int64 }))]);
+                return new Vector([vector_makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Int64 }))]);
             }
             if (init instanceof Uint8Array || init instanceof Uint8ClampedArray) {
-                return new vector_Vector([makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Uint8 }))]);
+                return new Vector([vector_makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Uint8 }))]);
             }
             if (init instanceof Uint16Array) {
-                return new vector_Vector([makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Uint16 }))]);
+                return new Vector([vector_makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Uint16 }))]);
             }
             if (init instanceof Uint32Array) {
-                return new vector_Vector([makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Uint32 }))]);
+                return new Vector([vector_makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Uint32 }))]);
             }
             if (init instanceof BigUint64Array) {
-                return new vector_Vector([makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Uint64 }))]);
+                return new Vector([vector_makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Uint64 }))]);
             }
             if (init instanceof Float32Array) {
-                return new vector_Vector([makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Float32 }))]);
+                return new Vector([vector_makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Float32 }))]);
             }
             if (init instanceof Float64Array) {
-                return new vector_Vector([makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Float64 }))]);
+                return new Vector([vector_makeData(Object.assign(Object.assign({}, props), { type: new dtypes.Float64 }))]);
             }
             throw new Error('Unrecognized input');
         }
@@ -6203,12 +6208,12 @@ function vector_makeVector(init) {
     throw new Error('Unrecognized input');
 }
 function unwrapInputs(x) {
-    return x instanceof Data ? [x] : (x instanceof vector_Vector ? x.data : vector_makeVector(x).data);
+    return x instanceof vector_Data ? [x] : (x instanceof Vector ? x.data : makeVector(x).data);
 }
 
 //# sourceMappingURL=vector.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/valid.mjs
+;// ./node_modules/apache-arrow/builder/valid.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -6277,7 +6282,7 @@ function valueToCase(x) {
 
 //# sourceMappingURL=valid.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/buffer.mjs
+;// ./node_modules/apache-arrow/builder/buffer.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -6411,7 +6416,7 @@ class OffsetsBufferBuilder extends DataBufferBuilder {
 
 //# sourceMappingURL=buffer.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder.mjs
+;// ./node_modules/apache-arrow/builder.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -6531,7 +6536,7 @@ class Builder {
      * Flush the `Builder` and return a `Vector<T>`.
      * @returns {Vector<T>} A `Vector<T>` of the flushed values.
      */
-    toVector() { return new vector_Vector([this.flush()]); }
+    toVector() { return new Vector([this.flush()]); }
     get ArrayType() { return this.type.ArrayType; }
     get nullCount() { return this._nulls.numInvalid; }
     get numChildren() { return this.children.length; }
@@ -6645,7 +6650,7 @@ class Builder {
         }
         const children = this.children.map((child) => child.flush());
         this.clear();
-        return data_makeData({
+        return makeData({
             type, length, nullCount,
             children, 'child': children[0],
             data, typeIds, nullBitmap, valueOffsets,
@@ -6743,7 +6748,12 @@ class VariableWidthBuilder extends Builder {
 
 //# sourceMappingURL=builder.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/message-header.mjs
+;// ./node_modules/apache-arrow/fb/message-header.mjs
+/* unused harmony import specifier */ var DictionaryBatch;
+/* unused harmony import specifier */ var RecordBatch;
+/* unused harmony import specifier */ var Schema;
+/* unused harmony import specifier */ var SparseTensor;
+/* unused harmony import specifier */ var Tensor;
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -6794,7 +6804,7 @@ function unionListToMessageHeader(type, accessor, index) {
 
 //# sourceMappingURL=message-header.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/block.mjs
+;// ./node_modules/apache-arrow/fb/block.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 class Block {
     constructor() {
@@ -6842,7 +6852,7 @@ class Block {
 
 // EXTERNAL MODULE: ./node_modules/flatbuffers/js/flatbuffers.js
 var flatbuffers = __webpack_require__(96558);
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/key-value.mjs
+;// ./node_modules/apache-arrow/fb/key-value.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 /**
@@ -6898,7 +6908,7 @@ class KeyValue {
 
 //# sourceMappingURL=key-value.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/metadata-version.mjs
+;// ./node_modules/apache-arrow/fb/metadata-version.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 /**
  * Logical types, vector layouts, and schemas
@@ -6940,7 +6950,7 @@ var MetadataVersion;
 
 //# sourceMappingURL=metadata-version.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/endianness.mjs
+;// ./node_modules/apache-arrow/fb/endianness.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 /**
  * ----------------------------------------------------------------------
@@ -6954,7 +6964,7 @@ var Endianness;
 
 //# sourceMappingURL=endianness.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/dictionary-kind.mjs
+;// ./node_modules/apache-arrow/fb/dictionary-kind.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 /**
  * ----------------------------------------------------------------------
@@ -6970,10 +6980,10 @@ var DictionaryKind;
 
 //# sourceMappingURL=dictionary-kind.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/int.mjs
+;// ./node_modules/apache-arrow/fb/int.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
-class int_Int {
+class Int {
     constructor() {
         this.bb = null;
         this.bb_pos = 0;
@@ -6984,11 +6994,11 @@ class int_Int {
         return this;
     }
     static getRootAsInt(bb, obj) {
-        return (obj || new int_Int()).__init(bb.readInt32(bb.position()) + bb.position(), bb);
+        return (obj || new Int()).__init(bb.readInt32(bb.position()) + bb.position(), bb);
     }
     static getSizePrefixedRootAsInt(bb, obj) {
         bb.setPosition(bb.position() + flatbuffers/* SIZE_PREFIX_LENGTH */.kc);
-        return (obj || new int_Int()).__init(bb.readInt32(bb.position()) + bb.position(), bb);
+        return (obj || new Int()).__init(bb.readInt32(bb.position()) + bb.position(), bb);
     }
     bitWidth() {
         const offset = this.bb.__offset(this.bb_pos, 4);
@@ -7012,16 +7022,16 @@ class int_Int {
         return offset;
     }
     static createInt(builder, bitWidth, isSigned) {
-        int_Int.startInt(builder);
-        int_Int.addBitWidth(builder, bitWidth);
-        int_Int.addIsSigned(builder, isSigned);
-        return int_Int.endInt(builder);
+        Int.startInt(builder);
+        Int.addBitWidth(builder, bitWidth);
+        Int.addIsSigned(builder, isSigned);
+        return Int.endInt(builder);
     }
 }
 
 //# sourceMappingURL=int.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/dictionary-encoding.mjs
+;// ./node_modules/apache-arrow/fb/dictionary-encoding.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -7061,7 +7071,7 @@ class DictionaryEncoding {
      */
     indexType(obj) {
         const offset = this.bb.__offset(this.bb_pos, 6);
-        return offset ? (obj || new int_Int()).__init(this.bb.__indirect(this.bb_pos + offset), this.bb) : null;
+        return offset ? (obj || new Int()).__init(this.bb.__indirect(this.bb_pos + offset), this.bb) : null;
     }
     /**
      * By default, dictionaries are not ordered, or the order does not have
@@ -7100,7 +7110,33 @@ class DictionaryEncoding {
 
 //# sourceMappingURL=dictionary-encoding.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/type.mjs
+;// ./node_modules/apache-arrow/fb/type.mjs
+/* unused harmony import specifier */ var type_Binary;
+/* unused harmony import specifier */ var type_BinaryView;
+/* unused harmony import specifier */ var type_Bool;
+/* unused harmony import specifier */ var type_Date;
+/* unused harmony import specifier */ var type_Decimal;
+/* unused harmony import specifier */ var type_Duration;
+/* unused harmony import specifier */ var type_FixedSizeBinary;
+/* unused harmony import specifier */ var type_FixedSizeList;
+/* unused harmony import specifier */ var FloatingPoint;
+/* unused harmony import specifier */ var type_Int;
+/* unused harmony import specifier */ var Interval;
+/* unused harmony import specifier */ var type_LargeBinary;
+/* unused harmony import specifier */ var type_LargeList;
+/* unused harmony import specifier */ var LargeListView;
+/* unused harmony import specifier */ var type_LargeUtf8;
+/* unused harmony import specifier */ var type_List;
+/* unused harmony import specifier */ var ListView;
+/* unused harmony import specifier */ var type_Map;
+/* unused harmony import specifier */ var type_Null;
+/* unused harmony import specifier */ var RunEndEncoded;
+/* unused harmony import specifier */ var Struct_;
+/* unused harmony import specifier */ var Time;
+/* unused harmony import specifier */ var Timestamp;
+/* unused harmony import specifier */ var Union;
+/* unused harmony import specifier */ var type_Utf8;
+/* unused harmony import specifier */ var type_Utf8View;
 // automatically generated by the FlatBuffers compiler, do not modify
 /* eslint-disable @typescript-eslint/no-unused-vars, @typescript-eslint/no-explicit-any, @typescript-eslint/no-non-null-assertion */
 
@@ -7167,30 +7203,30 @@ var type_Type;
 function unionToType(type, accessor) {
     switch (type_Type[type]) {
         case 'NONE': return null;
-        case 'Null': return accessor(new Null());
-        case 'Int': return accessor(new Int());
+        case 'Null': return accessor(new type_Null());
+        case 'Int': return accessor(new type_Int());
         case 'FloatingPoint': return accessor(new FloatingPoint());
-        case 'Binary': return accessor(new Binary());
-        case 'Utf8': return accessor(new Utf8());
-        case 'Bool': return accessor(new Bool());
-        case 'Decimal': return accessor(new Decimal());
-        case 'Date': return accessor(new Date());
+        case 'Binary': return accessor(new type_Binary());
+        case 'Utf8': return accessor(new type_Utf8());
+        case 'Bool': return accessor(new type_Bool());
+        case 'Decimal': return accessor(new type_Decimal());
+        case 'Date': return accessor(new type_Date());
         case 'Time': return accessor(new Time());
         case 'Timestamp': return accessor(new Timestamp());
         case 'Interval': return accessor(new Interval());
-        case 'List': return accessor(new List());
+        case 'List': return accessor(new type_List());
         case 'Struct_': return accessor(new Struct_());
         case 'Union': return accessor(new Union());
-        case 'FixedSizeBinary': return accessor(new FixedSizeBinary());
-        case 'FixedSizeList': return accessor(new FixedSizeList());
-        case 'Map': return accessor(new Map());
-        case 'Duration': return accessor(new Duration());
-        case 'LargeBinary': return accessor(new LargeBinary());
-        case 'LargeUtf8': return accessor(new LargeUtf8());
-        case 'LargeList': return accessor(new LargeList());
+        case 'FixedSizeBinary': return accessor(new type_FixedSizeBinary());
+        case 'FixedSizeList': return accessor(new type_FixedSizeList());
+        case 'Map': return accessor(new type_Map());
+        case 'Duration': return accessor(new type_Duration());
+        case 'LargeBinary': return accessor(new type_LargeBinary());
+        case 'LargeUtf8': return accessor(new type_LargeUtf8());
+        case 'LargeList': return accessor(new type_LargeList());
         case 'RunEndEncoded': return accessor(new RunEndEncoded());
-        case 'BinaryView': return accessor(new BinaryView());
-        case 'Utf8View': return accessor(new Utf8View());
+        case 'BinaryView': return accessor(new type_BinaryView());
+        case 'Utf8View': return accessor(new type_Utf8View());
         case 'ListView': return accessor(new ListView());
         case 'LargeListView': return accessor(new LargeListView());
         default: return null;
@@ -7199,30 +7235,30 @@ function unionToType(type, accessor) {
 function unionListToType(type, accessor, index) {
     switch (type_Type[type]) {
         case 'NONE': return null;
-        case 'Null': return accessor(index, new Null());
-        case 'Int': return accessor(index, new Int());
+        case 'Null': return accessor(index, new type_Null());
+        case 'Int': return accessor(index, new type_Int());
         case 'FloatingPoint': return accessor(index, new FloatingPoint());
-        case 'Binary': return accessor(index, new Binary());
-        case 'Utf8': return accessor(index, new Utf8());
-        case 'Bool': return accessor(index, new Bool());
-        case 'Decimal': return accessor(index, new Decimal());
-        case 'Date': return accessor(index, new Date());
+        case 'Binary': return accessor(index, new type_Binary());
+        case 'Utf8': return accessor(index, new type_Utf8());
+        case 'Bool': return accessor(index, new type_Bool());
+        case 'Decimal': return accessor(index, new type_Decimal());
+        case 'Date': return accessor(index, new type_Date());
         case 'Time': return accessor(index, new Time());
         case 'Timestamp': return accessor(index, new Timestamp());
         case 'Interval': return accessor(index, new Interval());
-        case 'List': return accessor(index, new List());
+        case 'List': return accessor(index, new type_List());
         case 'Struct_': return accessor(index, new Struct_());
         case 'Union': return accessor(index, new Union());
-        case 'FixedSizeBinary': return accessor(index, new FixedSizeBinary());
-        case 'FixedSizeList': return accessor(index, new FixedSizeList());
-        case 'Map': return accessor(index, new Map());
-        case 'Duration': return accessor(index, new Duration());
-        case 'LargeBinary': return accessor(index, new LargeBinary());
-        case 'LargeUtf8': return accessor(index, new LargeUtf8());
-        case 'LargeList': return accessor(index, new LargeList());
+        case 'FixedSizeBinary': return accessor(index, new type_FixedSizeBinary());
+        case 'FixedSizeList': return accessor(index, new type_FixedSizeList());
+        case 'Map': return accessor(index, new type_Map());
+        case 'Duration': return accessor(index, new type_Duration());
+        case 'LargeBinary': return accessor(index, new type_LargeBinary());
+        case 'LargeUtf8': return accessor(index, new type_LargeUtf8());
+        case 'LargeList': return accessor(index, new type_LargeList());
         case 'RunEndEncoded': return accessor(index, new RunEndEncoded());
-        case 'BinaryView': return accessor(index, new BinaryView());
-        case 'Utf8View': return accessor(index, new Utf8View());
+        case 'BinaryView': return accessor(index, new type_BinaryView());
+        case 'Utf8View': return accessor(index, new type_Utf8View());
         case 'ListView': return accessor(index, new ListView());
         case 'LargeListView': return accessor(index, new LargeListView());
         default: return null;
@@ -7231,7 +7267,7 @@ function unionListToType(type, accessor, index) {
 
 //# sourceMappingURL=type.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/field.mjs
+;// ./node_modules/apache-arrow/fb/field.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -7242,7 +7278,7 @@ function unionListToType(type, accessor, index) {
  * A field represents a named column in a record / row batch or child of a
  * nested type.
  */
-class field_Field {
+class Field {
     constructor() {
         this.bb = null;
         this.bb_pos = 0;
@@ -7253,11 +7289,11 @@ class field_Field {
         return this;
     }
     static getRootAsField(bb, obj) {
-        return (obj || new field_Field()).__init(bb.readInt32(bb.position()) + bb.position(), bb);
+        return (obj || new Field()).__init(bb.readInt32(bb.position()) + bb.position(), bb);
     }
     static getSizePrefixedRootAsField(bb, obj) {
         bb.setPosition(bb.position() + flatbuffers/* SIZE_PREFIX_LENGTH */.kc);
-        return (obj || new field_Field()).__init(bb.readInt32(bb.position()) + bb.position(), bb);
+        return (obj || new Field()).__init(bb.readInt32(bb.position()) + bb.position(), bb);
     }
     name(optionalEncoding) {
         const offset = this.bb.__offset(this.bb_pos, 4);
@@ -7294,7 +7330,7 @@ class field_Field {
      */
     children(index, obj) {
         const offset = this.bb.__offset(this.bb_pos, 14);
-        return offset ? (obj || new field_Field()).__init(this.bb.__indirect(this.bb.__vector(this.bb_pos + offset) + index * 4), this.bb) : null;
+        return offset ? (obj || new Field()).__init(this.bb.__indirect(this.bb.__vector(this.bb_pos + offset) + index * 4), this.bb) : null;
     }
     childrenLength() {
         const offset = this.bb.__offset(this.bb_pos, 14);
@@ -7363,7 +7399,7 @@ class field_Field {
 
 //# sourceMappingURL=field.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/schema.mjs
+;// ./node_modules/apache-arrow/fb/schema.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 /* eslint-disable @typescript-eslint/no-unused-vars, @typescript-eslint/no-explicit-any, @typescript-eslint/no-non-null-assertion */
 
@@ -7402,7 +7438,7 @@ class schema_Schema {
     }
     fields(index, obj) {
         const offset = this.bb.__offset(this.bb_pos, 6);
-        return offset ? (obj || new field_Field()).__init(this.bb.__indirect(this.bb.__vector(this.bb_pos + offset) + index * 4), this.bb) : null;
+        return offset ? (obj || new Field()).__init(this.bb.__indirect(this.bb.__vector(this.bb_pos + offset) + index * 4), this.bb) : null;
     }
     fieldsLength() {
         const offset = this.bb.__offset(this.bb_pos, 6);
@@ -7488,7 +7524,7 @@ class schema_Schema {
 
 //# sourceMappingURL=schema.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/footer.mjs
+;// ./node_modules/apache-arrow/fb/footer.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -7600,7 +7636,7 @@ class Footer {
 
 //# sourceMappingURL=footer.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/schema.mjs
+;// ./node_modules/apache-arrow/schema.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -7754,7 +7790,7 @@ function generateDictionaryMap(fields, dictionaries = new Map()) {
     for (let i = -1, n = fields.length; ++i < n;) {
         const field = fields[i];
         const type = field.type;
-        if (type_DataType.isDictionary(type)) {
+        if (DataType.isDictionary(type)) {
             if (!dictionaries.has(type.id)) {
                 dictionaries.set(type.id, type.dictionary);
             }
@@ -7771,7 +7807,7 @@ function generateDictionaryMap(fields, dictionaries = new Map()) {
 
 //# sourceMappingURL=schema.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/ipc/metadata/file.mjs
+;// ./node_modules/apache-arrow/ipc/metadata/file.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -7911,7 +7947,7 @@ class FileBlock {
 
 //# sourceMappingURL=file.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/body-compression-method.mjs
+;// ./node_modules/apache-arrow/fb/body-compression-method.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 /**
  * Provided for forward compatibility in case we need to support different
@@ -7934,7 +7970,7 @@ var BodyCompressionMethod;
 
 //# sourceMappingURL=body-compression-method.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/compression-type.mjs
+;// ./node_modules/apache-arrow/fb/compression-type.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 var CompressionType;
 (function (CompressionType) {
@@ -7944,7 +7980,7 @@ var CompressionType;
 
 //# sourceMappingURL=compression-type.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/body-compression.mjs
+;// ./node_modules/apache-arrow/fb/body-compression.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -8009,7 +8045,7 @@ class BodyCompression {
 
 //# sourceMappingURL=body-compression.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/buffer.mjs
+;// ./node_modules/apache-arrow/fb/buffer.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 /**
  * ----------------------------------------------------------------------
@@ -8055,7 +8091,7 @@ class Buffer {
 
 //# sourceMappingURL=buffer.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/field-node.mjs
+;// ./node_modules/apache-arrow/fb/field-node.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 /**
  * ----------------------------------------------------------------------
@@ -8106,7 +8142,7 @@ class FieldNode {
 
 //# sourceMappingURL=field-node.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/record-batch.mjs
+;// ./node_modules/apache-arrow/fb/record-batch.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 /* eslint-disable @typescript-eslint/no-unused-vars, @typescript-eslint/no-explicit-any, @typescript-eslint/no-non-null-assertion */
 
@@ -8243,7 +8279,7 @@ class record_batch_RecordBatch {
 
 //# sourceMappingURL=record-batch.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/dictionary-batch.mjs
+;// ./node_modules/apache-arrow/fb/dictionary-batch.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -8309,7 +8345,7 @@ class dictionary_batch_DictionaryBatch {
 
 //# sourceMappingURL=dictionary-batch.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/floating-point.mjs
+;// ./node_modules/apache-arrow/fb/floating-point.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -8353,7 +8389,7 @@ class floating_point_FloatingPoint {
 
 //# sourceMappingURL=floating-point.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/decimal.mjs
+;// ./node_modules/apache-arrow/fb/decimal.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 /**
@@ -8428,7 +8464,7 @@ class decimal_Decimal {
 
 //# sourceMappingURL=decimal.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/date.mjs
+;// ./node_modules/apache-arrow/fb/date.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -8480,7 +8516,7 @@ class date_Date {
 
 //# sourceMappingURL=date.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/time.mjs
+;// ./node_modules/apache-arrow/fb/time.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -8548,7 +8584,7 @@ class time_Time {
 
 //# sourceMappingURL=time.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/timestamp.mjs
+;// ./node_modules/apache-arrow/fb/timestamp.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -8707,7 +8743,7 @@ class timestamp_Timestamp {
 
 //# sourceMappingURL=timestamp.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/interval.mjs
+;// ./node_modules/apache-arrow/fb/interval.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -8751,7 +8787,7 @@ class interval_Interval {
 
 //# sourceMappingURL=interval.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/duration.mjs
+;// ./node_modules/apache-arrow/fb/duration.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -8795,7 +8831,7 @@ class duration_Duration {
 
 //# sourceMappingURL=duration.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/union.mjs
+;// ./node_modules/apache-arrow/fb/union.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 
@@ -8871,7 +8907,7 @@ class union_Union {
 
 //# sourceMappingURL=union.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/fixed-size-binary.mjs
+;// ./node_modules/apache-arrow/fb/fixed-size-binary.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 class fixed_size_binary_FixedSizeBinary {
@@ -8917,7 +8953,7 @@ class fixed_size_binary_FixedSizeBinary {
 
 //# sourceMappingURL=fixed-size-binary.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/fixed-size-list.mjs
+;// ./node_modules/apache-arrow/fb/fixed-size-list.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 class fixed_size_list_FixedSizeList {
@@ -8963,7 +8999,7 @@ class fixed_size_list_FixedSizeList {
 
 //# sourceMappingURL=fixed-size-list.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/map.mjs
+;// ./node_modules/apache-arrow/fb/map.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 /**
@@ -9036,7 +9072,7 @@ class map_Map {
 
 //# sourceMappingURL=map.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/message.mjs
+;// ./node_modules/apache-arrow/fb/message.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 /* eslint-disable @typescript-eslint/no-unused-vars, @typescript-eslint/no-explicit-any, @typescript-eslint/no-non-null-assertion */
 
@@ -9135,7 +9171,7 @@ class message_Message {
 
 //# sourceMappingURL=message.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/null.mjs
+;// ./node_modules/apache-arrow/fb/null.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 /**
@@ -9173,7 +9209,7 @@ class null_Null {
 
 //# sourceMappingURL=null.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/binary.mjs
+;// ./node_modules/apache-arrow/fb/binary.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 /**
@@ -9211,7 +9247,7 @@ class binary_Binary {
 
 //# sourceMappingURL=binary.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/binary-view.mjs
+;// ./node_modules/apache-arrow/fb/binary-view.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 /* eslint-disable @typescript-eslint/no-unused-vars, @typescript-eslint/no-explicit-any, @typescript-eslint/no-non-null-assertion */
 
@@ -9256,7 +9292,7 @@ class binary_view_BinaryView {
 
 //# sourceMappingURL=binary-view.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/large-binary.mjs
+;// ./node_modules/apache-arrow/fb/large-binary.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 /**
@@ -9295,7 +9331,7 @@ class large_binary_LargeBinary {
 
 //# sourceMappingURL=large-binary.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/bool.mjs
+;// ./node_modules/apache-arrow/fb/bool.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 class bool_Bool {
@@ -9330,7 +9366,7 @@ class bool_Bool {
 
 //# sourceMappingURL=bool.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/utf8.mjs
+;// ./node_modules/apache-arrow/fb/utf8.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 /**
@@ -9368,7 +9404,7 @@ class utf8_Utf8 {
 
 //# sourceMappingURL=utf8.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/utf8-view.mjs
+;// ./node_modules/apache-arrow/fb/utf8-view.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 /* eslint-disable @typescript-eslint/no-unused-vars, @typescript-eslint/no-explicit-any, @typescript-eslint/no-non-null-assertion */
 
@@ -9413,7 +9449,7 @@ class utf8_view_Utf8View {
 
 //# sourceMappingURL=utf8-view.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/large-utf8.mjs
+;// ./node_modules/apache-arrow/fb/large-utf8.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 /**
@@ -9452,7 +9488,7 @@ class large_utf8_LargeUtf8 {
 
 //# sourceMappingURL=large-utf8.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/list.mjs
+;// ./node_modules/apache-arrow/fb/list.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 class list_List {
@@ -9487,7 +9523,7 @@ class list_List {
 
 //# sourceMappingURL=list.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/large-list.mjs
+;// ./node_modules/apache-arrow/fb/large-list.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 /**
@@ -9526,7 +9562,7 @@ class large_list_LargeList {
 
 //# sourceMappingURL=large-list.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/fb/struct-.mjs
+;// ./node_modules/apache-arrow/fb/struct-.mjs
 // automatically generated by the FlatBuffers compiler, do not modify
 
 /**
@@ -9566,7 +9602,7 @@ class struct_Struct_ {
 
 //# sourceMappingURL=struct-.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor/typeassembler.mjs
+;// ./node_modules/apache-arrow/visitor/typeassembler.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -9618,10 +9654,10 @@ class TypeAssembler extends Visitor {
         return null_Null.endNull(b);
     }
     visitInt(node, b) {
-        int_Int.startInt(b);
-        int_Int.addBitWidth(b, node.bitWidth);
-        int_Int.addIsSigned(b, node.isSigned);
-        return int_Int.endInt(b);
+        Int.startInt(b);
+        Int.addBitWidth(b, node.bitWidth);
+        Int.addIsSigned(b, node.isSigned);
+        return Int.endInt(b);
     }
     visitFloat(node, b) {
         floating_point_FloatingPoint.startFloatingPoint(b);
@@ -9744,7 +9780,7 @@ const typeassembler_instance = new TypeAssembler();
 
 //# sourceMappingURL=typeassembler.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/ipc/metadata/json.mjs
+;// ./node_modules/apache-arrow/ipc/metadata/json.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -9869,17 +9905,17 @@ function indexTypeFromJSON(_type) {
 function typeFromJSON(f, children) {
     const typeId = f['type']['name'];
     switch (typeId) {
-        case 'NONE': return new type_Null();
-        case 'null': return new type_Null();
-        case 'binary': return new type_Binary();
-        case 'largebinary': return new type_LargeBinary();
-        case 'binaryview': return new type_BinaryView();
-        case 'utf8': return new type_Utf8();
-        case 'largeutf8': return new type_LargeUtf8();
-        case 'utf8view': return new type_Utf8View();
-        case 'bool': return new type_Bool();
-        case 'list': return new type_List((children || [])[0]);
-        case 'largelist': return new type_LargeList((children || [])[0]);
+        case 'NONE': return new Null();
+        case 'null': return new Null();
+        case 'binary': return new Binary();
+        case 'largebinary': return new LargeBinary();
+        case 'binaryview': return new BinaryView();
+        case 'utf8': return new Utf8();
+        case 'largeutf8': return new LargeUtf8();
+        case 'utf8view': return new Utf8View();
+        case 'bool': return new Bool();
+        case 'list': return new List((children || [])[0]);
+        case 'largelist': return new LargeList((children || [])[0]);
         case 'struct': return new Struct(children || []);
         case 'struct_': return new Struct(children || []);
     }
@@ -9894,7 +9930,7 @@ function typeFromJSON(f, children) {
         }
         case 'decimal': {
             const t = f['type'];
-            return new type_Decimal(t['scale'], t['precision'], t['bitWidth']);
+            return new Decimal(t['scale'], t['precision'], t['bitWidth']);
         }
         case 'date': {
             const t = f['type'];
@@ -9914,7 +9950,7 @@ function typeFromJSON(f, children) {
         }
         case 'duration': {
             const t = f['type'];
-            return new type_Duration(TimeUnit[t['unit']]);
+            return new Duration(TimeUnit[t['unit']]);
         }
         case 'union': {
             const t = f['type'];
@@ -9924,11 +9960,11 @@ function typeFromJSON(f, children) {
         }
         case 'fixedsizebinary': {
             const t = f['type'];
-            return new type_FixedSizeBinary(t['byteWidth']);
+            return new FixedSizeBinary(t['byteWidth']);
         }
         case 'fixedsizelist': {
             const t = f['type'];
-            return new type_FixedSizeList(t['listSize'], (children || [])[0]);
+            return new FixedSizeList(t['listSize'], (children || [])[0]);
         }
         case 'map': {
             const t = f['type'];
@@ -9940,7 +9976,7 @@ function typeFromJSON(f, children) {
 
 //# sourceMappingURL=json.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/ipc/metadata/message.mjs
+;// ./node_modules/apache-arrow/ipc/metadata/message.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -10328,22 +10364,22 @@ function decodeIndexType(_type) {
 function decodeFieldType(f, children) {
     const typeId = f.typeType();
     switch (typeId) {
-        case type_Type['NONE']: return new type_Null();
-        case type_Type['Null']: return new type_Null();
-        case type_Type['Binary']: return new type_Binary();
-        case type_Type['LargeBinary']: return new type_LargeBinary();
-        case type_Type['BinaryView']: return new type_BinaryView();
-        case type_Type['Utf8']: return new type_Utf8();
-        case type_Type['LargeUtf8']: return new type_LargeUtf8();
-        case type_Type['Utf8View']: return new type_Utf8View();
-        case type_Type['Bool']: return new type_Bool();
-        case type_Type['List']: return new type_List((children || [])[0]);
-        case type_Type['LargeList']: return new type_LargeList((children || [])[0]);
+        case type_Type['NONE']: return new Null();
+        case type_Type['Null']: return new Null();
+        case type_Type['Binary']: return new Binary();
+        case type_Type['LargeBinary']: return new LargeBinary();
+        case type_Type['BinaryView']: return new BinaryView();
+        case type_Type['Utf8']: return new Utf8();
+        case type_Type['LargeUtf8']: return new LargeUtf8();
+        case type_Type['Utf8View']: return new Utf8View();
+        case type_Type['Bool']: return new Bool();
+        case type_Type['List']: return new List((children || [])[0]);
+        case type_Type['LargeList']: return new LargeList((children || [])[0]);
         case type_Type['Struct_']: return new Struct(children || []);
     }
     switch (typeId) {
         case type_Type['Int']: {
-            const t = f.type(new int_Int());
+            const t = f.type(new Int());
             return new Int_(t.isSigned(), t.bitWidth());
         }
         case type_Type['FloatingPoint']: {
@@ -10352,7 +10388,7 @@ function decodeFieldType(f, children) {
         }
         case type_Type['Decimal']: {
             const t = f.type(new decimal_Decimal());
-            return new type_Decimal(t.scale(), t.precision(), t.bitWidth());
+            return new Decimal(t.scale(), t.precision(), t.bitWidth());
         }
         case type_Type['Date']: {
             const t = f.type(new date_Date());
@@ -10372,7 +10408,7 @@ function decodeFieldType(f, children) {
         }
         case type_Type['Duration']: {
             const t = f.type(new duration_Duration());
-            return new type_Duration(t.unit());
+            return new Duration(t.unit());
         }
         case type_Type['Union']: {
             const t = f.type(new union_Union());
@@ -10380,11 +10416,11 @@ function decodeFieldType(f, children) {
         }
         case type_Type['FixedSizeBinary']: {
             const t = f.type(new fixed_size_binary_FixedSizeBinary());
-            return new type_FixedSizeBinary(t.byteWidth());
+            return new FixedSizeBinary(t.byteWidth());
         }
         case type_Type['FixedSizeList']: {
             const t = f.type(new fixed_size_list_FixedSizeList());
-            return new type_FixedSizeList(t.listSize(), (children || [])[0]);
+            return new FixedSizeList(t.listSize(), (children || [])[0]);
         }
         case type_Type['Map']: {
             const t = f.type(new map_Map());
@@ -10426,7 +10462,7 @@ function encodeField(b, field) {
     let dictionaryOffset = -1;
     const type = field.type;
     let typeId = field.typeId;
-    if (!type_DataType.isDictionary(type)) {
+    if (!DataType.isDictionary(type)) {
         typeOffset = typeassembler_instance.visit(type, b);
     }
     else {
@@ -10435,9 +10471,9 @@ function encodeField(b, field) {
         typeOffset = typeassembler_instance.visit(type.dictionary, b);
     }
     const childOffsets = (type.children || []).map((f) => schema_Field.encode(b, f));
-    const childrenVectorOffset = field_Field.createChildrenVector(b, childOffsets);
+    const childrenVectorOffset = Field.createChildrenVector(b, childOffsets);
     const metadataOffset = !(field.metadata && field.metadata.size > 0) ? -1 :
-        field_Field.createCustomMetadataVector(b, [...field.metadata].map(([k, v]) => {
+        Field.createCustomMetadataVector(b, [...field.metadata].map(([k, v]) => {
             const key = b.createString(`${k}`);
             const val = b.createString(`${v}`);
             KeyValue.startKeyValue(b);
@@ -10448,21 +10484,21 @@ function encodeField(b, field) {
     if (field.name) {
         nameOffset = b.createString(field.name);
     }
-    field_Field.startField(b);
-    field_Field.addType(b, typeOffset);
-    field_Field.addTypeType(b, typeId);
-    field_Field.addChildren(b, childrenVectorOffset);
-    field_Field.addNullable(b, !!field.nullable);
+    Field.startField(b);
+    Field.addType(b, typeOffset);
+    Field.addTypeType(b, typeId);
+    Field.addChildren(b, childrenVectorOffset);
+    Field.addNullable(b, !!field.nullable);
     if (nameOffset !== -1) {
-        field_Field.addName(b, nameOffset);
+        Field.addName(b, nameOffset);
     }
     if (dictionaryOffset !== -1) {
-        field_Field.addDictionary(b, dictionaryOffset);
+        Field.addDictionary(b, dictionaryOffset);
     }
     if (metadataOffset !== -1) {
-        field_Field.addCustomMetadata(b, metadataOffset);
+        Field.addCustomMetadata(b, metadataOffset);
     }
-    return field_Field.endField(b);
+    return Field.endField(b);
 }
 /** @ignore */
 function encodeRecordBatch(b, recordBatch) {
@@ -10531,7 +10567,7 @@ const platformIsLittleEndian = (() => {
 
 //# sourceMappingURL=message.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/interfaces.mjs
+;// ./node_modules/apache-arrow/io/interfaces.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -10665,7 +10701,7 @@ class AsyncQueue extends ReadableInterop {
 
 //# sourceMappingURL=interfaces.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/stream.mjs
+;// ./node_modules/apache-arrow/io/stream.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -10706,7 +10742,7 @@ class AsyncByteQueue extends AsyncQueue {
             const buffers = [];
             let byteLength = 0;
             try {
-                for (var _d = true, _e = modules_asyncValues(this), _f; _f = yield _e.next(), _a = _f.done, !_a; _d = true) {
+                for (var _d = true, _e = __asyncValues(this), _f; _f = yield _e.next(), _a = _f.done, !_a; _d = true) {
                     _c = _f.value;
                     _d = false;
                     const chunk = _c;
@@ -10827,7 +10863,7 @@ class AsyncByteStreamSource {
 
 //# sourceMappingURL=stream.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/file.mjs
+;// ./node_modules/apache-arrow/io/file.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -10956,7 +10992,7 @@ class AsyncRandomAccessFile extends AsyncByteStream {
 
 //# sourceMappingURL=file.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/int.mjs
+;// ./node_modules/apache-arrow/util/int.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -11329,7 +11365,7 @@ class Int128 {
 
 //# sourceMappingURL=int.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/interval.mjs
+;// ./node_modules/apache-arrow/util/interval.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -11406,7 +11442,7 @@ function toIntervalMonthDayNanoObjects(array, stringifyNano) {
 
 //# sourceMappingURL=interval.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor/vectorloader.mjs
+;// ./node_modules/apache-arrow/visitor/vectorloader.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -11451,28 +11487,28 @@ class VectorLoader extends Visitor {
         return super.visit(node instanceof schema_Field ? node.type : node);
     }
     visitNull(type, { length } = this.nextFieldNode()) {
-        return data_makeData({ type, length });
+        return makeData({ type, length });
     }
     visitBool(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
     }
     visitInt(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
     }
     visitFloat(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
     }
     visitUtf8(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), data: this.readData(type) });
     }
     visitLargeUtf8(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), data: this.readData(type) });
     }
     visitUtf8View(type, { length, nullCount } = this.nextFieldNode()) {
         const nullBitmap = this.readNullBitmap(type, nullCount);
         const views = this.readData(type);
         const variadicBuffers = this.readVariadicBuffers(this.nextVariadicBufferCount());
-        return data_makeData({
+        return makeData({
             type,
             length,
             nullCount,
@@ -11482,16 +11518,16 @@ class VectorLoader extends Visitor {
         });
     }
     visitBinary(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), data: this.readData(type) });
     }
     visitLargeBinary(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), data: this.readData(type) });
     }
     visitBinaryView(type, { length, nullCount } = this.nextFieldNode()) {
         const nullBitmap = this.readNullBitmap(type, nullCount);
         const views = this.readData(type);
         const variadicBuffers = this.readVariadicBuffers(this.nextVariadicBufferCount());
-        return data_makeData({
+        return makeData({
             type,
             length,
             nullCount,
@@ -11501,28 +11537,28 @@ class VectorLoader extends Visitor {
         });
     }
     visitFixedSizeBinary(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
     }
     visitDate(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
     }
     visitTimestamp(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
     }
     visitTime(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
     }
     visitDecimal(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
     }
     visitList(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), 'child': this.visit(type.children[0]) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), 'child': this.visit(type.children[0]) });
     }
     visitLargeList(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), 'child': this.visit(type.children[0]) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), 'child': this.visit(type.children[0]) });
     }
     visitStruct(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), children: this.visitMany(type.children) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), children: this.visitMany(type.children) });
     }
     visitUnion(type, { length, nullCount } = this.nextFieldNode()) {
         if (this.metadataVersion < MetadataVersion.V5) {
@@ -11533,25 +11569,25 @@ class VectorLoader extends Visitor {
             : this.visitDenseUnion(type, { length, nullCount });
     }
     visitDenseUnion(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, typeIds: this.readTypeIds(type), valueOffsets: this.readOffsets(type), children: this.visitMany(type.children) });
+        return makeData({ type, length, nullCount, typeIds: this.readTypeIds(type), valueOffsets: this.readOffsets(type), children: this.visitMany(type.children) });
     }
     visitSparseUnion(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, typeIds: this.readTypeIds(type), children: this.visitMany(type.children) });
+        return makeData({ type, length, nullCount, typeIds: this.readTypeIds(type), children: this.visitMany(type.children) });
     }
     visitDictionary(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type.indices), dictionary: this.readDictionary(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type.indices), dictionary: this.readDictionary(type) });
     }
     visitInterval(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
     }
     visitDuration(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), data: this.readData(type) });
     }
     visitFixedSizeList(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), 'child': this.visit(type.children[0]) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), 'child': this.visit(type.children[0]) });
     }
     visitMap(type, { length, nullCount } = this.nextFieldNode()) {
-        return data_makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), 'child': this.visit(type.children[0]) });
+        return makeData({ type, length, nullCount, nullBitmap: this.readNullBitmap(type, nullCount), valueOffsets: this.readOffsets(type), 'child': this.visit(type.children[0]) });
     }
     nextFieldNode() { return this.nodes[++this.nodesIndex]; }
     nextBufferRange() { return this.buffers[++this.buffersIndex]; }
@@ -11591,34 +11627,34 @@ class JSONVectorLoader extends VectorLoader {
     }
     readData(type, { offset } = this.nextBufferRange()) {
         const { sources } = this;
-        if (type_DataType.isTimestamp(type)) {
+        if (DataType.isTimestamp(type)) {
             return toArrayBufferView(Uint8Array, int_Int64.convertArray(sources[offset]));
         }
-        else if ((type_DataType.isInt(type) || type_DataType.isTime(type)) && type.bitWidth === 64 || type_DataType.isDuration(type)) {
+        else if ((DataType.isInt(type) || DataType.isTime(type)) && type.bitWidth === 64 || DataType.isDuration(type)) {
             return toArrayBufferView(Uint8Array, int_Int64.convertArray(sources[offset]));
         }
-        else if (type_DataType.isDate(type) && type.unit === DateUnit.MILLISECOND) {
+        else if (DataType.isDate(type) && type.unit === DateUnit.MILLISECOND) {
             return toArrayBufferView(Uint8Array, int_Int64.convertArray(sources[offset]));
         }
-        else if (type_DataType.isDecimal(type)) {
+        else if (DataType.isDecimal(type)) {
             return toArrayBufferView(Uint8Array, Int128.convertArray(sources[offset]));
         }
-        else if (type_DataType.isBinary(type) || type_DataType.isLargeBinary(type) || type_DataType.isFixedSizeBinary(type)) {
+        else if (DataType.isBinary(type) || DataType.isLargeBinary(type) || DataType.isFixedSizeBinary(type)) {
             return binaryDataFromJSON(sources[offset]);
         }
-        else if (type_DataType.isBinaryView(type)) {
+        else if (DataType.isBinaryView(type)) {
             return binaryViewDataFromJSON(sources[offset]);
         }
-        else if (type_DataType.isUtf8View(type)) {
+        else if (DataType.isUtf8View(type)) {
             return utf8ViewDataFromJSON(sources[offset]);
         }
-        else if (type_DataType.isBool(type)) {
+        else if (DataType.isBool(type)) {
             return packBools(sources[offset]);
         }
-        else if (type_DataType.isUtf8(type) || type_DataType.isLargeUtf8(type)) {
+        else if (DataType.isUtf8(type) || DataType.isLargeUtf8(type)) {
             return encodeUtf8(sources[offset].join(''));
         }
-        else if (type_DataType.isInterval(type)) {
+        else if (DataType.isInterval(type)) {
             switch (type.unit) {
                 case IntervalUnit.DAY_TIME:
                     return toIntervalDayTimeInt32Array(sources[offset]);
@@ -11730,7 +11766,7 @@ class CompressedVectorLoader extends VectorLoader {
 
 //# sourceMappingURL=vectorloader.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor/typecomparator.mjs
+;// ./node_modules/apache-arrow/visitor/typecomparator.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -11905,13 +11941,13 @@ function compareSchemas(schema, other) {
 function compareFields(field, other) {
     return typecomparator_instance.compareFields(field, other);
 }
-function typecomparator_compareTypes(type, other) {
+function compareTypes(type, other) {
     return typecomparator_instance.visit(type, other);
 }
 
 //# sourceMappingURL=typecomparator.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/util/recordbatch.mjs
+;// ./node_modules/apache-arrow/util/recordbatch.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -11952,7 +11988,7 @@ function uniformlyDistributeChunksAcrossRecordBatches(schema, cols) {
         if (Number.isFinite(batchLength)) {
             children = distributeChildren(fields, batchLength, children, cols, memo);
             if (batchLength > 0) {
-                batches[numBatches++] = data_makeData({
+                batches[numBatches++] = makeData({
                     type: new Struct(fields),
                     length: batchLength,
                     nullCount: 0,
@@ -11985,7 +12021,7 @@ function distributeChildren(fields, batchLength, children, columns, memo) {
         else {
             const field = fields[i];
             fields[i] = field.clone({ nullable: true });
-            children[i] = (_a = child === null || child === void 0 ? void 0 : child._changeLengthAndBackfillNullBitmap(batchLength)) !== null && _a !== void 0 ? _a : data_makeData({
+            children[i] = (_a = child === null || child === void 0 ? void 0 : child._changeLengthAndBackfillNullBitmap(batchLength)) !== null && _a !== void 0 ? _a : makeData({
                 type: field.type,
                 length: batchLength,
                 nullCount: batchLength,
@@ -11998,7 +12034,9 @@ function distributeChildren(fields, batchLength, children, columns, memo) {
 
 //# sourceMappingURL=recordbatch.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/table.mjs
+;// ./node_modules/apache-arrow/table.mjs
+/* unused harmony import specifier */ var vectorFromArray;
+/* unused harmony import specifier */ var table_makeVector;
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -12038,7 +12076,7 @@ const kTableSymbol = Symbol.for('apache-arrow/Table');
  * or {@link tableFromArrays} to create a table in JavaScript. To create a table from the IPC format, use
  * {@link tableFromIPC}.
  */
-class table_Table {
+class Table {
     /**
      * Check if an object is an instance of Table.
      * This works across different instances of the Arrow library.
@@ -12067,10 +12105,10 @@ class table_Table {
                 if (x instanceof recordbatch_RecordBatch) {
                     return [x];
                 }
-                else if (x instanceof table_Table) {
+                else if (x instanceof Table) {
                     return x.batches;
                 }
-                else if (x instanceof data_Data) {
+                else if (x instanceof Data) {
                     if (x.type instanceof Struct) {
                         return [new recordbatch_RecordBatch(new apache_arrow_schema_Schema(x.type.children), x)];
                     }
@@ -12083,7 +12121,7 @@ class table_Table {
                 }
                 else if (typeof x === 'object') {
                     const keys = Object.keys(x);
-                    const vecs = keys.map((k) => new vector_Vector([x[k]]));
+                    const vecs = keys.map((k) => new Vector([x[k]]));
                     const batchSchema = schema !== null && schema !== void 0 ? schema : new apache_arrow_schema_Schema(keys.map((k, i) => new schema_Field(String(k), vecs[i].type, vecs[i].nullable)));
                     const [, batches] = distributeVectorsIntoRecordBatches(batchSchema, vecs);
                     return batches.length === 0 ? [new recordbatch_RecordBatch(x)] : batches;
@@ -12174,7 +12212,7 @@ class table_Table {
      */
     [Symbol.iterator]() {
         if (this.batches.length > 0) {
-            return iterator_instance.visit(new vector_Vector(this.data));
+            return iterator_instance.visit(new Vector(this.data));
         }
         return (new Array(0))[Symbol.iterator]();
     }
@@ -12202,7 +12240,7 @@ class table_Table {
     concat(...others) {
         const schema = this.schema;
         const data = this.data.concat(others.flatMap(({ data }) => data));
-        return new table_Table(schema, data.map((data) => new recordbatch_RecordBatch(schema, data)));
+        return new Table(schema, data.map((data) => new recordbatch_RecordBatch(schema, data)));
     }
     /**
      * Return a zero-copy sub-section of this Table.
@@ -12214,7 +12252,7 @@ class table_Table {
         const schema = this.schema;
         [begin, end] = clampRange({ length: this.numRows }, begin, end);
         const data = sliceChunks(this.data, this._offsets, begin, end);
-        return new table_Table(schema, data.map((chunk) => new recordbatch_RecordBatch(schema, chunk)));
+        return new Table(schema, data.map((chunk) => new recordbatch_RecordBatch(schema, chunk)));
     }
     /**
      * Returns a child Vector by name, or null if this Vector has no child with the given name.
@@ -12234,10 +12272,10 @@ class table_Table {
             const data = this.data.map((data) => data.children[index]);
             if (data.length === 0) {
                 const { type } = this.schema.fields[index];
-                const empty = data_makeData({ type, length: 0, nullCount: 0 });
+                const empty = makeData({ type, length: 0, nullCount: 0 });
                 data.push(empty._changeLengthAndBackfillNullBitmap(this.numRows));
             }
-            return new vector_Vector(data);
+            return new Vector(data);
         }
         return null;
     }
@@ -12256,7 +12294,7 @@ class table_Table {
         let batches = [...this.batches];
         if (index > -1 && index < this.numCols) {
             if (!child) {
-                child = new vector_Vector([data_makeData({ type: new type_Null, length: this.numRows })]);
+                child = new Vector([makeData({ type: new Null, length: this.numRows })]);
             }
             const fields = schema.fields.slice();
             const field = fields[index].clone({ type: child.type });
@@ -12264,7 +12302,7 @@ class table_Table {
             [fields[index], children[index]] = [field, child];
             [schema, batches] = distributeVectorsIntoRecordBatches(schema, children);
         }
-        return new table_Table(schema, batches);
+        return new Table(schema, batches);
     }
     /**
      * Construct a new Table containing only specified columns.
@@ -12285,7 +12323,7 @@ class table_Table {
     selectAt(columnIndices) {
         const schema = this.schema.selectAt(columnIndices);
         const data = this.batches.map((batch) => batch.selectAt(columnIndices));
-        return new table_Table(schema, data);
+        return new Table(schema, data);
     }
     assign(other) {
         const fields = this.schema.fields;
@@ -12300,13 +12338,13 @@ class table_Table {
             ...fields.map((_, i) => [i, oldToNew[i]]).map(([i, j]) => (j === undefined ? this.getChildAt(i) : other.getChildAt(j))),
             ...indices.map((i) => other.getChildAt(i))
         ].filter(Boolean);
-        return new table_Table(...distributeVectorsIntoRecordBatches(schema, columns));
+        return new Table(...distributeVectorsIntoRecordBatches(schema, columns));
     }
 }
 table_a = Symbol.toStringTag;
 // Initialize this static property via an IIFE so bundlers don't tree-shake
 // out this logic, but also so we're still compliant with `"sideEffects": false`
-table_Table[table_a] = ((proto) => {
+Table[table_a] = ((proto) => {
     proto.schema = null;
     proto.batches = [];
     proto._offsets = new Uint32Array([0]);
@@ -12318,11 +12356,11 @@ table_Table[table_a] = ((proto) => {
     proto['set'] = wrapChunkedCall2(instance.getVisitFn(Type.Struct));
     proto['indexOf'] = wrapChunkedIndexOf(indexof_instance.getVisitFn(Type.Struct));
     return 'Table';
-})(table_Table.prototype);
-Object.defineProperty(table_Table, Symbol.hasInstance, {
+})(Table.prototype);
+Object.defineProperty(Table, Symbol.hasInstance, {
     value: function isTableInstance(instance) {
         return Function.prototype[Symbol.hasInstance].call(this, instance)
-            || (this === table_Table && table_Table.isTable(instance));
+            || (this === Table && Table.isTable(instance));
     },
 });
 /**
@@ -12342,9 +12380,9 @@ function makeTable(input) {
     const vecs = {};
     const inputs = Object.entries(input);
     for (const [key, col] of inputs) {
-        vecs[key] = makeVector(col);
+        vecs[key] = table_makeVector(col);
     }
-    return new table_Table(vecs);
+    return new Table(vecs);
 }
 /**
  * Creates a new Table from an object of typed arrays or JavaScript arrays.
@@ -12366,12 +12404,12 @@ function tableFromArrays(input) {
     for (const [key, col] of inputs) {
         vecs[key] = vectorFromArray(col);
     }
-    return new table_Table(vecs);
+    return new Table(vecs);
 }
 
 //# sourceMappingURL=table.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/recordbatch.mjs
+;// ./node_modules/apache-arrow/recordbatch.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -12423,13 +12461,13 @@ class recordbatch_RecordBatch {
                     throw new TypeError('RecordBatch constructor expects a [Schema, Data] pair.');
                 }
                 [,
-                    this.data = data_makeData({
+                    this.data = makeData({
                         nullCount: 0,
                         type: new Struct(this.schema.fields),
-                        children: this.schema.fields.map((f) => data_makeData({ type: f.type, nullCount: 0 }))
+                        children: this.schema.fields.map((f) => makeData({ type: f.type, nullCount: 0 }))
                     }),
                     this._metadata = new Map()] = args;
-                if (!(this.data instanceof data_Data)) {
+                if (!(this.data instanceof Data)) {
                     throw new TypeError('RecordBatch constructor expects a [Schema, Data] pair.');
                 }
                 [this.schema, this.data] = ensureSameLengthData(this.schema, this.data.children, this.data.length);
@@ -12448,7 +12486,7 @@ class recordbatch_RecordBatch {
                     children: new Array(),
                 });
                 const schema = new apache_arrow_schema_Schema(fields);
-                const data = data_makeData({ type: new Struct(fields), length, children, nullCount: 0 });
+                const data = makeData({ type: new Struct(fields), length, children, nullCount: 0 });
                 [this.schema, this.data] = ensureSameLengthData(schema, data.children, length);
                 this._metadata = new Map();
                 break;
@@ -12518,7 +12556,7 @@ class recordbatch_RecordBatch {
      * Iterator for rows in this RecordBatch.
      */
     [Symbol.iterator]() {
-        return iterator_instance.visit(new vector_Vector([this.data]));
+        return iterator_instance.visit(new Vector([this.data]));
     }
     /**
      * Return a JavaScript Array of the RecordBatch rows.
@@ -12532,7 +12570,7 @@ class recordbatch_RecordBatch {
      * @param others Additional RecordBatch to add to the end of this RecordBatch.
      */
     concat(...others) {
-        return new table_Table(this.schema, [this, ...others]);
+        return new Table(this.schema, [this, ...others]);
     }
     /**
      * Return a zero-copy sub-section of this RecordBatch.
@@ -12540,7 +12578,7 @@ class recordbatch_RecordBatch {
      * @param end The end of the specified portion of the RecordBatch. This is exclusive of the row at the index 'end'.
      */
     slice(begin, end) {
-        const [slice] = new vector_Vector([this.data]).slice(begin, end).data;
+        const [slice] = new Vector([this.data]).slice(begin, end).data;
         return new recordbatch_RecordBatch(this.schema, slice, this._metadata);
     }
     /**
@@ -12557,7 +12595,7 @@ class recordbatch_RecordBatch {
      */
     getChildAt(index) {
         if (index > -1 && index < this.schema.fields.length) {
-            return new vector_Vector([this.data.children[index]]);
+            return new Vector([this.data.children[index]]);
         }
         return null;
     }
@@ -12575,14 +12613,14 @@ class recordbatch_RecordBatch {
         let data = this.data;
         if (index > -1 && index < this.numCols) {
             if (!child) {
-                child = new vector_Vector([data_makeData({ type: new type_Null, length: this.numRows })]);
+                child = new Vector([makeData({ type: new Null, length: this.numRows })]);
             }
             const fields = schema.fields.slice();
             const children = data.children.slice();
             const field = fields[index].clone({ type: child.type });
             [fields[index], children[index]] = [field, child.data[0]];
             schema = new apache_arrow_schema_Schema(fields, new Map(this.schema.metadata));
-            data = data_makeData({ type: new Struct(fields), length: data.length, children });
+            data = makeData({ type: new Struct(fields), length: data.length, children });
         }
         return new recordbatch_RecordBatch(schema, data, this._metadata);
     }
@@ -12602,7 +12640,7 @@ class recordbatch_RecordBatch {
                 children[index] = this.data.children[index];
             }
         }
-        return new recordbatch_RecordBatch(schema, data_makeData({ type, length: this.numRows, children }), this._metadata);
+        return new recordbatch_RecordBatch(schema, makeData({ type, length: this.numRows, children }), this._metadata);
     }
     /**
      * Construct a new RecordBatch containing only columns at the specified indices.
@@ -12613,7 +12651,7 @@ class recordbatch_RecordBatch {
     selectAt(columnIndices) {
         const schema = this.schema.selectAt(columnIndices);
         const children = columnIndices.map((i) => this.data.children[i]).filter(Boolean);
-        const subset = data_makeData({ type: new Struct(schema.fields), length: this.numRows, children });
+        const subset = makeData({ type: new Struct(schema.fields), length: this.numRows, children });
         return new recordbatch_RecordBatch(schema, subset, this._metadata);
     }
 }
@@ -12642,7 +12680,7 @@ function ensureSameLengthData(schema, chunks, maxLength = chunks.reduce((max, co
         const chunk = chunks[idx];
         if (!chunk || chunk.length !== maxLength) {
             fields[idx] = field.clone({ nullable: true });
-            children[idx] = (_b = chunk === null || chunk === void 0 ? void 0 : chunk._changeLengthAndBackfillNullBitmap(maxLength)) !== null && _b !== void 0 ? _b : data_makeData({
+            children[idx] = (_b = chunk === null || chunk === void 0 ? void 0 : chunk._changeLengthAndBackfillNullBitmap(maxLength)) !== null && _b !== void 0 ? _b : makeData({
                 type: field.type,
                 length: maxLength,
                 nullCount: maxLength,
@@ -12652,7 +12690,7 @@ function ensureSameLengthData(schema, chunks, maxLength = chunks.reduce((max, co
     }
     return [
         schema.assign(fields),
-        data_makeData({ type: new Struct(fields), length: maxLength, children })
+        makeData({ type: new Struct(fields), length: maxLength, children })
     ];
 }
 /** @ignore */
@@ -12665,7 +12703,7 @@ function collectDictionaries(fields, children, dictionaries = new Map()) {
             for (const next of [data, ...(((_c = data === null || data === void 0 ? void 0 : data.dictionary) === null || _c === void 0 ? void 0 : _c.data) || [])]) {
                 collectDictionaries(type.children, next === null || next === void 0 ? void 0 : next.children, dictionaries);
             }
-            if (type_DataType.isDictionary(type)) {
+            if (DataType.isDictionary(type)) {
                 const { id } = type;
                 if (!dictionaries.has(id)) {
                     if (data === null || data === void 0 ? void 0 : data.dictionary) {
@@ -12690,15 +12728,15 @@ function collectDictionaries(fields, children, dictionaries = new Map()) {
  */
 class _InternalEmptyPlaceholderRecordBatch extends recordbatch_RecordBatch {
     constructor(schema, metadata) {
-        const children = schema.fields.map((f) => data_makeData({ type: f.type }));
-        const data = data_makeData({ type: new Struct(schema.fields), length: 0, nullCount: 0, children });
+        const children = schema.fields.map((f) => makeData({ type: f.type }));
+        const data = makeData({ type: new Struct(schema.fields), length: 0, nullCount: 0, children });
         super(schema, data, metadata || new Map());
     }
 }
 
 //# sourceMappingURL=recordbatch.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/ipc/message.mjs
+;// ./node_modules/apache-arrow/ipc/message.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -12989,7 +13027,7 @@ const magicX2AndPadding = magicLength * 2 + PADDING;
 
 //# sourceMappingURL=message.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/ipc/compression/validators.mjs
+;// ./node_modules/apache-arrow/ipc/compression/validators.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -13062,7 +13100,7 @@ const compressionValidators = {
 
 //# sourceMappingURL=validators.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/ipc/compression/registry.mjs
+;// ./node_modules/apache-arrow/ipc/compression/registry.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -13100,7 +13138,7 @@ const compressionRegistry = new _CompressionRegistry();
 
 //# sourceMappingURL=registry.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/ipc/compression/constants.mjs
+;// ./node_modules/apache-arrow/ipc/compression/constants.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -13122,7 +13160,7 @@ const COMPRESS_LENGTH_PREFIX = 8;
 
 //# sourceMappingURL=constants.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/ipc/reader.mjs
+;// ./node_modules/apache-arrow/ipc/reader.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -13285,7 +13323,7 @@ class RecordBatchStreamReader extends RecordBatchReader {
     }
     readAll() { return [...this]; }
     [Symbol.iterator]() { return this._impl[Symbol.iterator](); }
-    [Symbol.asyncIterator]() { return modules_asyncGenerator(this, arguments, function* _a() { yield modules_await(yield* __asyncDelegator(modules_asyncValues(this[Symbol.iterator]()))); }); }
+    [Symbol.asyncIterator]() { return __asyncGenerator(this, arguments, function* _a() { yield __await(yield* __asyncDelegator(__asyncValues(this[Symbol.iterator]()))); }); }
 }
 /** @ignore */
 class AsyncRecordBatchStreamReader extends RecordBatchReader {
@@ -13298,7 +13336,7 @@ class AsyncRecordBatchStreamReader extends RecordBatchReader {
             var _a, e_1, _b, _c;
             const batches = new Array();
             try {
-                for (var _d = true, _e = modules_asyncValues(this), _f; _f = yield _e.next(), _a = _f.done, !_a; _d = true) {
+                for (var _d = true, _e = __asyncValues(this), _f; _f = yield _e.next(), _a = _f.done, !_a; _d = true) {
                     _c = _f.value;
                     _d = false;
                     const batch = _c;
@@ -13370,7 +13408,7 @@ class RecordBatchReaderImpl {
         else {
             children = this._loadVectors(header, body, this.schema.fields);
         }
-        const data = data_makeData({ type: new Struct(this.schema.fields), length: header.length, children });
+        const data = makeData({ type: new Struct(this.schema.fields), length: header.length, children });
         return new recordbatch_RecordBatch(this.schema, data, messageMetadata);
     }
     _loadDictionaryBatch(header, body) {
@@ -13394,8 +13432,8 @@ class RecordBatchReaderImpl {
             data = this._loadVectors(header.data, body, [type]);
         }
         // const data = this._loadVectors(header.data, body, [type]);
-        return (dictionary && isDelta ? dictionary.concat(new vector_Vector(data)) :
-            new vector_Vector(data)).memoize();
+        return (dictionary && isDelta ? dictionary.concat(new Vector(data)) :
+            new Vector(data)).memoize();
     }
     _loadVectors(header, body, types) {
         return new VectorLoader(body, header.nodes, header.buffers, this.dictionaries, this.schema.metadataVersion, header.variadicBufferCounts).visitMany(types);
@@ -13788,17 +13826,17 @@ function* readAllSync(source) {
 }
 /** @ignore */
 function readAllAsync(source) {
-    return modules_asyncGenerator(this, arguments, function* readAllAsync_1() {
-        const reader = yield modules_await(RecordBatchReader.from(source));
+    return __asyncGenerator(this, arguments, function* readAllAsync_1() {
+        const reader = yield __await(RecordBatchReader.from(source));
         try {
-            if (!(yield modules_await(reader.open({ autoDestroy: false }))).closed) {
+            if (!(yield __await(reader.open({ autoDestroy: false }))).closed) {
                 do {
-                    yield yield modules_await(reader);
-                } while (!(yield modules_await(reader.reset().open())).closed);
+                    yield yield __await(reader);
+                } while (!(yield __await(reader.reset().open())).closed);
             }
         }
         finally {
-            yield modules_await(reader.cancel());
+            yield __await(reader.cancel());
         }
     });
 }
@@ -13821,7 +13859,7 @@ function fromAsyncByteStream(source) {
         return bytes && bytes.byteLength >= 4 ? !checkForMagicArrowString(bytes)
             ? new AsyncRecordBatchStreamReader(new AsyncRecordBatchStreamReaderImpl(source))
             : new RecordBatchFileReader(new RecordBatchFileReaderImpl(yield source.read()))
-            : new AsyncRecordBatchStreamReader(new AsyncRecordBatchStreamReaderImpl(function () { return modules_asyncGenerator(this, arguments, function* () { }); }()));
+            : new AsyncRecordBatchStreamReader(new AsyncRecordBatchStreamReaderImpl(function () { return __asyncGenerator(this, arguments, function* () { }); }()));
     });
 }
 /** @ignore */
@@ -13838,7 +13876,7 @@ function fromFileHandle(source) {
 
 //# sourceMappingURL=reader.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor/vectorassembler.mjs
+;// ./node_modules/apache-arrow/visitor/vectorassembler.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -13883,23 +13921,23 @@ class VectorAssembler extends Visitor {
         this._variadicBufferCounts = [];
     }
     visit(data) {
-        if (data instanceof vector_Vector) {
+        if (data instanceof Vector) {
             this.visitMany(data.data);
             return this;
         }
         const { type } = data;
-        if (!type_DataType.isDictionary(type)) {
+        if (!DataType.isDictionary(type)) {
             const { length } = data;
             if (length > 2147483647) {
                 /* istanbul ignore next */
                 throw new RangeError('Cannot write arrays larger than 2^31 - 1 in length');
             }
-            if (type_DataType.isUnion(type)) {
+            if (DataType.isUnion(type)) {
                 this.nodes.push(new message_FieldNode(length, 0));
             }
             else {
                 const { nullCount } = data;
-                if (!type_DataType.isNull(type)) {
+                if (!DataType.isNull(type)) {
                     addBuffer.call(this, nullCount <= 0
                         ? new Uint8Array(0) // placeholder validity buffer
                         : truncateBitmap(data.offset, length, data.nullBitmap));
@@ -14072,7 +14110,7 @@ VectorAssembler.prototype.visitMap = assembleListVector;
 
 //# sourceMappingURL=vectorassembler.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor/jsontypeassembler.mjs
+;// ./node_modules/apache-arrow/visitor/jsontypeassembler.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -14177,7 +14215,7 @@ class JSONTypeAssembler extends Visitor {
 
 //# sourceMappingURL=jsontypeassembler.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor/jsonvectorassembler.mjs
+;// ./node_modules/apache-arrow/visitor/jsonvectorassembler.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -14214,9 +14252,9 @@ class JSONVectorAssembler extends Visitor {
     visit({ name }, data) {
         const { length } = data;
         const { offset, nullCount, nullBitmap } = data;
-        const type = type_DataType.isDictionary(data.type) ? data.type.indices : data.type;
+        const type = DataType.isDictionary(data.type) ? data.type.indices : data.type;
         const buffers = Object.assign([], data.buffers, { [BufferType.VALIDITY]: undefined });
-        return Object.assign({ 'name': name, 'count': length, 'VALIDITY': (type_DataType.isNull(type) || type_DataType.isUnion(type))
+        return Object.assign({ 'name': name, 'count': length, 'VALIDITY': (DataType.isNull(type) || DataType.isUnion(type))
                 ? undefined
                 : nullCount <= 0 ? Array.from({ length }, () => 1)
                     : [...new BitIterator(nullBitmap, offset, length, null, getBit)] }, super.visit(data.clone(type, offset, length, 0, buffers)));
@@ -14236,16 +14274,16 @@ class JSONVectorAssembler extends Visitor {
         return { 'DATA': [...data.values] };
     }
     visitUtf8(data) {
-        return { 'DATA': [...new vector_Vector([data])], 'OFFSET': [...data.valueOffsets] };
+        return { 'DATA': [...new Vector([data])], 'OFFSET': [...data.valueOffsets] };
     }
     visitLargeUtf8(data) {
-        return { 'DATA': [...new vector_Vector([data])], 'OFFSET': [...bigNumsToStrings(data.valueOffsets, 2)] };
+        return { 'DATA': [...new Vector([data])], 'OFFSET': [...bigNumsToStrings(data.valueOffsets, 2)] };
     }
     visitBinary(data) {
-        return { 'DATA': [...binaryToString(new vector_Vector([data]))], 'OFFSET': [...data.valueOffsets] };
+        return { 'DATA': [...binaryToString(new Vector([data]))], 'OFFSET': [...data.valueOffsets] };
     }
     visitLargeBinary(data) {
-        return { 'DATA': [...binaryToString(new vector_Vector([data]))], 'OFFSET': [...bigNumsToStrings(data.valueOffsets, 2)] };
+        return { 'DATA': [...binaryToString(new Vector([data]))], 'OFFSET': [...bigNumsToStrings(data.valueOffsets, 2)] };
     }
     visitBinaryView(data) {
         return binaryViewDataToJSON(data, (bytes) => Array.from(bytes)
@@ -14257,7 +14295,7 @@ class JSONVectorAssembler extends Visitor {
         return binaryViewDataToJSON(data, (bytes) => Array.from(bytes).map(b => String.fromCodePoint(b)).join(''));
     }
     visitFixedSizeBinary(data) {
-        return { 'DATA': [...binaryToString(new vector_Vector([data]))] };
+        return { 'DATA': [...binaryToString(new Vector([data]))] };
     }
     visitDate(data) {
         return {
@@ -14379,7 +14417,7 @@ function binaryViewDataToJSON(data, formatInlined) {
 
 //# sourceMappingURL=jsonvectorassembler.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/ipc/writer.mjs
+;// ./node_modules/apache-arrow/ipc/writer.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -14535,7 +14573,7 @@ class RecordBatchWriter extends ReadableInterop {
         else if (payload == null) {
             return this.finish() && undefined;
         }
-        else if (payload instanceof table_Table && !(schema = payload.schema)) {
+        else if (payload instanceof Table && !(schema = payload.schema)) {
             return this.finish() && undefined;
         }
         else if (payload instanceof recordbatch_RecordBatch && !(schema = payload.schema)) {
@@ -14552,7 +14590,7 @@ class RecordBatchWriter extends ReadableInterop {
                 this._writeRecordBatch(payload);
             }
         }
-        else if (payload instanceof table_Table) {
+        else if (payload instanceof Table) {
             this.writeAll(payload.batches);
         }
         else if (isIterable(payload)) {
@@ -14660,7 +14698,7 @@ class RecordBatchWriter extends ReadableInterop {
         return { byteLength: currentOffset, bufferRegions, buffers: compressedBuffers };
     }
     _writeDictionaryBatch(dictionary, id, isDelta = false) {
-        const { byteLength, nodes, bufferRegions, buffers, variadicBufferCounts } = this._assembleRecordBatch(new vector_Vector([dictionary]));
+        const { byteLength, nodes, bufferRegions, buffers, variadicBufferCounts } = this._assembleRecordBatch(new Vector([dictionary]));
         const recordBatch = new message_RecordBatch(dictionary.length, nodes, bufferRegions, this._compression, variadicBufferCounts);
         const dictionaryBatch = new message_DictionaryBatch(recordBatch, id, isDelta);
         const message = Message.from(dictionaryBatch, byteLength);
@@ -14714,10 +14752,10 @@ class RecordBatchWriter extends ReadableInterop {
     }
 }
 /** @ignore */
-class writer_RecordBatchStreamWriter extends RecordBatchWriter {
+class RecordBatchStreamWriter extends RecordBatchWriter {
     /** @nocollapse */
     static writeAll(input, options) {
-        const writer = new writer_RecordBatchStreamWriter(options);
+        const writer = new RecordBatchStreamWriter(options);
         if (isPromise(input)) {
             return input.then((x) => writer.writeAll(x));
         }
@@ -14728,10 +14766,10 @@ class writer_RecordBatchStreamWriter extends RecordBatchWriter {
     }
 }
 /** @ignore */
-class writer_RecordBatchFileWriter extends RecordBatchWriter {
+class RecordBatchFileWriter extends RecordBatchWriter {
     /** @nocollapse */
     static writeAll(input, options) {
-        const writer = new writer_RecordBatchFileWriter(options);
+        const writer = new RecordBatchFileWriter(options);
         if (isPromise(input)) {
             return input.then((x) => writer.writeAll(x));
         }
@@ -14826,7 +14864,7 @@ class RecordBatchJSONWriter extends RecordBatchWriter {
 /** @ignore */
 function writeAll(writer, input) {
     let chunks = input;
-    if (input instanceof table_Table) {
+    if (input instanceof Table) {
         chunks = input.batches;
         writer.reset(undefined, input.schema);
     }
@@ -14841,7 +14879,7 @@ function writeAllAsync(writer, batches) {
         var _a, batches_1, batches_1_1;
         var _b, e_1, _c, _d;
         try {
-            for (_a = true, batches_1 = modules_asyncValues(batches); batches_1_1 = yield batches_1.next(), _b = batches_1_1.done, !_b; _a = true) {
+            for (_a = true, batches_1 = __asyncValues(batches); batches_1_1 = yield batches_1.next(), _b = batches_1_1.done, !_b; _a = true) {
                 _d = batches_1_1.value;
                 _a = false;
                 const batch = _d;
@@ -14865,7 +14903,7 @@ function fieldToJSON({ name, type, nullable }) {
         'name': name, 'nullable': nullable,
         'type': assembler.visit(type),
         'children': (type.children || []).map((field) => fieldToJSON(field)),
-        'dictionary': !type_DataType.isDictionary(type) ? undefined : {
+        'dictionary': !DataType.isDictionary(type) ? undefined : {
             'id': type.id,
             'isOrdered': type.isOrdered,
             'indexType': assembler.visit(type.indices)
@@ -14896,8 +14934,8 @@ function recordBatchToJSON(records) {
 //# sourceMappingURL=writer.mjs.map
 
 // EXTERNAL MODULE: external "node:stream"
-var external_node_stream_ = __webpack_require__(57075);
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/node/iterable.mjs
+var external_node_stream_ = __webpack_require__(99068);
+;// ./node_modules/apache-arrow/io/node/iterable.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15008,7 +15046,7 @@ class AsyncIterableReadable extends external_node_stream_.Readable {
 
 //# sourceMappingURL=iterable.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/binary.mjs
+;// ./node_modules/apache-arrow/builder/binary.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15064,7 +15102,7 @@ class BinaryBuilder extends VariableWidthBuilder {
 
 //# sourceMappingURL=binary.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/largebinary.mjs
+;// ./node_modules/apache-arrow/builder/largebinary.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15120,7 +15158,7 @@ class LargeBinaryBuilder extends VariableWidthBuilder {
 
 //# sourceMappingURL=largebinary.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/bool.mjs
+;// ./node_modules/apache-arrow/builder/bool.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15152,7 +15190,7 @@ class BoolBuilder extends Builder {
 
 //# sourceMappingURL=bool.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/date.mjs
+;// ./node_modules/apache-arrow/builder/date.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15186,7 +15224,7 @@ DateMillisecondBuilder.prototype._setValue = setDateMillisecond;
 
 //# sourceMappingURL=date.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/decimal.mjs
+;// ./node_modules/apache-arrow/builder/decimal.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15212,7 +15250,7 @@ DecimalBuilder.prototype._setValue = setDecimal;
 
 //# sourceMappingURL=decimal.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/dictionary.mjs
+;// ./node_modules/apache-arrow/builder/dictionary.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15297,7 +15335,7 @@ class DictionaryBuilder extends Builder {
 
 //# sourceMappingURL=dictionary.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/fixedsizebinary.mjs
+;// ./node_modules/apache-arrow/builder/fixedsizebinary.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15323,7 +15361,7 @@ FixedSizeBinaryBuilder.prototype._setValue = setFixedSizeBinary;
 
 //# sourceMappingURL=fixedsizebinary.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/fixedsizelist.mjs
+;// ./node_modules/apache-arrow/builder/fixedsizelist.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15363,14 +15401,14 @@ class FixedSizeListBuilder extends Builder {
             throw new Error('FixedSizeListBuilder can only have one child.');
         }
         const childIndex = this.children.push(child);
-        this.type = new type_FixedSizeList(this.type.listSize, new schema_Field(name, child.type, true));
+        this.type = new FixedSizeList(this.type.listSize, new schema_Field(name, child.type, true));
         return childIndex;
     }
 }
 
 //# sourceMappingURL=fixedsizelist.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/float.mjs
+;// ./node_modules/apache-arrow/builder/float.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15411,7 +15449,7 @@ class Float64Builder extends FloatBuilder {
 
 //# sourceMappingURL=float.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/interval.mjs
+;// ./node_modules/apache-arrow/builder/interval.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15449,7 +15487,7 @@ IntervalMonthDayNanoBuilder.prototype._setValue = setIntervalMonthDayNano;
 
 //# sourceMappingURL=interval.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/duration.mjs
+;// ./node_modules/apache-arrow/builder/duration.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15491,7 +15529,7 @@ DurationNanosecondBuilder.prototype._setValue = setDurationNanosecond;
 
 //# sourceMappingURL=duration.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/int.mjs
+;// ./node_modules/apache-arrow/builder/int.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15542,7 +15580,7 @@ class Uint64Builder extends IntBuilder {
 
 //# sourceMappingURL=int.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/list.mjs
+;// ./node_modules/apache-arrow/builder/list.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15574,7 +15612,7 @@ class ListBuilder extends VariableWidthBuilder {
             throw new Error('ListBuilder can only have one child.');
         }
         this.children[this.numChildren] = child;
-        this.type = new type_List(new schema_Field(name, child.type, true));
+        this.type = new List(new schema_Field(name, child.type, true));
         return this.numChildren - 1;
     }
     _flushPending(pending) {
@@ -15598,7 +15636,7 @@ class ListBuilder extends VariableWidthBuilder {
 
 //# sourceMappingURL=list.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/largelist.mjs
+;// ./node_modules/apache-arrow/builder/largelist.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15631,7 +15669,7 @@ class LargeListBuilder extends VariableWidthBuilder {
             throw new Error('LargeListBuilder can only have one child.');
         }
         this.children[this.numChildren] = child;
-        this.type = new type_LargeList(new schema_Field(name, child.type, true));
+        this.type = new LargeList(new schema_Field(name, child.type, true));
         return this.numChildren - 1;
     }
     _flushPending(pending) {
@@ -15655,7 +15693,7 @@ class LargeListBuilder extends VariableWidthBuilder {
 
 //# sourceMappingURL=largelist.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/map.mjs
+;// ./node_modules/apache-arrow/builder/map.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15717,7 +15755,7 @@ class MapBuilder extends VariableWidthBuilder {
 
 //# sourceMappingURL=map.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/null.mjs
+;// ./node_modules/apache-arrow/builder/null.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15747,7 +15785,7 @@ class NullBuilder extends Builder {
 
 //# sourceMappingURL=null.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/struct.mjs
+;// ./node_modules/apache-arrow/builder/struct.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15794,7 +15832,7 @@ class StructBuilder extends Builder {
 
 //# sourceMappingURL=struct.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/timestamp.mjs
+;// ./node_modules/apache-arrow/builder/timestamp.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15836,7 +15874,7 @@ TimestampNanosecondBuilder.prototype._setValue = setTimestampNanosecond;
 
 //# sourceMappingURL=timestamp.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/time.mjs
+;// ./node_modules/apache-arrow/builder/time.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15878,7 +15916,7 @@ TimeNanosecondBuilder.prototype._setValue = setTimeNanosecond;
 
 //# sourceMappingURL=time.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/union.mjs
+;// ./node_modules/apache-arrow/builder/union.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -15962,7 +16000,7 @@ class DenseUnionBuilder extends UnionBuilder {
 
 //# sourceMappingURL=union.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/utf8.mjs
+;// ./node_modules/apache-arrow/builder/utf8.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -16006,7 +16044,7 @@ Utf8Builder.prototype._flushPending = BinaryBuilder.prototype._flushPending;
 
 //# sourceMappingURL=utf8.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/largeutf8.mjs
+;// ./node_modules/apache-arrow/builder/largeutf8.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -16050,7 +16088,7 @@ LargeUtf8Builder.prototype._flushPending = LargeBinaryBuilder.prototype._flushPe
 
 //# sourceMappingURL=largeutf8.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/binaryview.mjs
+;// ./node_modules/apache-arrow/builder/binaryview.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -16099,29 +16137,29 @@ class BinaryViewBuilder extends Builder {
     writeBinaryValue(index, data) {
         const length = data.length;
         // Ensure views buffer has space up to this index (similar to FixedWidthBuilder)
-        const bytesNeeded = (index + 1) * type_BinaryView.ELEMENT_WIDTH;
+        const bytesNeeded = (index + 1) * BinaryView.ELEMENT_WIDTH;
         const currentBytes = this._views.length;
         if (bytesNeeded > currentBytes) {
             this._views.reserve(bytesNeeded - currentBytes);
         }
         const viewBuffer = this._views.buffer;
-        const viewOffset = index * type_BinaryView.ELEMENT_WIDTH;
-        const view = new DataView(viewBuffer.buffer, viewBuffer.byteOffset + viewOffset, type_BinaryView.ELEMENT_WIDTH);
+        const viewOffset = index * BinaryView.ELEMENT_WIDTH;
+        const view = new DataView(viewBuffer.buffer, viewBuffer.byteOffset + viewOffset, BinaryView.ELEMENT_WIDTH);
         // Write length (4 bytes, little-endian)
-        view.setInt32(type_BinaryView.LENGTH_OFFSET, length, true);
-        if (length <= type_BinaryView.INLINE_CAPACITY) {
+        view.setInt32(BinaryView.LENGTH_OFFSET, length, true);
+        if (length <= BinaryView.INLINE_CAPACITY) {
             // Inline: store data directly in view struct (up to 12 bytes)
-            viewBuffer.set(data, viewOffset + type_BinaryView.INLINE_OFFSET);
+            viewBuffer.set(data, viewOffset + BinaryView.INLINE_OFFSET);
             // Zero out remaining bytes
-            for (let i = length; i < type_BinaryView.INLINE_CAPACITY; i++) {
-                viewBuffer[viewOffset + type_BinaryView.INLINE_OFFSET + i] = 0;
+            for (let i = length; i < BinaryView.INLINE_CAPACITY; i++) {
+                viewBuffer[viewOffset + BinaryView.INLINE_OFFSET + i] = 0;
             }
         }
         else {
             // Out-of-line: store in variadic buffer
             // Write prefix (first 4 bytes of data)
             const prefix = new DataView(data.buffer, data.byteOffset, Math.min(4, length));
-            view.setUint32(type_BinaryView.INLINE_OFFSET, prefix.getUint32(0, true), true);
+            view.setUint32(BinaryView.INLINE_OFFSET, prefix.getUint32(0, true), true);
             // Allocate space in variadic buffer
             if (!this._currentBuffer || this._currentBufferOffset + length > this._bufferSize) {
                 // Start a new buffer
@@ -16136,8 +16174,8 @@ class BinaryViewBuilder extends Builder {
             const bufferData = this._currentBuffer.reserve(length).buffer;
             bufferData.set(data, this._currentBufferOffset);
             // Write buffer index and offset to view struct
-            view.setInt32(type_BinaryView.BUFFER_INDEX_OFFSET, this._currentBufferIndex, true);
-            view.setInt32(type_BinaryView.BUFFER_OFFSET_OFFSET, this._currentBufferOffset, true);
+            view.setInt32(BinaryView.BUFFER_INDEX_OFFSET, this._currentBufferIndex, true);
+            view.setInt32(BinaryView.BUFFER_OFFSET_OFFSET, this._currentBufferOffset, true);
             this._currentBufferOffset += length;
         }
         return this;
@@ -16147,7 +16185,7 @@ class BinaryViewBuilder extends Builder {
     }
     setValid(index, isValid) {
         // Ensure space is allocated in the views buffer for this index
-        const bytesNeeded = (index + 1) * type_BinaryView.ELEMENT_WIDTH;
+        const bytesNeeded = (index + 1) * BinaryView.ELEMENT_WIDTH;
         const currentBytes = this._views.length;
         if (bytesNeeded > currentBytes) {
             this._views.reserve(bytesNeeded - currentBytes);
@@ -16156,8 +16194,8 @@ class BinaryViewBuilder extends Builder {
         if (!result) {
             // For null values, zero out the view struct
             const viewBuffer = this._views.buffer;
-            const viewOffset = index * type_BinaryView.ELEMENT_WIDTH;
-            for (let i = 0; i < type_BinaryView.ELEMENT_WIDTH; i++) {
+            const viewOffset = index * BinaryView.ELEMENT_WIDTH;
+            for (let i = 0; i < BinaryView.ELEMENT_WIDTH; i++) {
                 viewBuffer[viewOffset + i] = 0;
             }
         }
@@ -16179,7 +16217,7 @@ class BinaryViewBuilder extends Builder {
             this._currentBuffer = null;
             this._currentBufferOffset = 0;
         }
-        const views = _views.flush(length * type_BinaryView.ELEMENT_WIDTH);
+        const views = _views.flush(length * BinaryView.ELEMENT_WIDTH);
         const nullBitmap = nullCount > 0 ? _nulls.flush(length) : undefined;
         const variadicBuffers = this._variadicBuffers.slice();
         // Reset variadic buffers for next batch
@@ -16194,7 +16232,7 @@ class BinaryViewBuilder extends Builder {
             ['views']: views,
             ['variadicBuffers']: variadicBuffers
         };
-        return data_makeData(props);
+        return makeData(props);
     }
     finish() {
         this.finished = true;
@@ -16204,7 +16242,7 @@ class BinaryViewBuilder extends Builder {
 
 //# sourceMappingURL=binaryview.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/builder/utf8view.mjs
+;// ./node_modules/apache-arrow/builder/utf8view.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -16235,7 +16273,7 @@ class Utf8ViewBuilder extends BinaryViewBuilder {
 
 //# sourceMappingURL=utf8view.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/visitor/builderctor.mjs
+;// ./node_modules/apache-arrow/visitor/builderctor.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -16339,7 +16377,19 @@ const builderctor_instance = new GetBuilderCtor();
 
 //# sourceMappingURL=builderctor.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/factories.mjs
+;// ./node_modules/apache-arrow/factories.mjs
+/* unused harmony import specifier */ var factories_asyncGenerator;
+/* unused harmony import specifier */ var factories_asyncValues;
+/* unused harmony import specifier */ var factories_await;
+/* unused harmony import specifier */ var factories_Schema;
+/* unused harmony import specifier */ var factories_Field;
+/* unused harmony import specifier */ var factories_dtypes;
+/* unused harmony import specifier */ var factories_Data;
+/* unused harmony import specifier */ var factories_Vector;
+/* unused harmony import specifier */ var factories_makeVector;
+/* unused harmony import specifier */ var factories_Table;
+/* unused harmony import specifier */ var factories_RecordBatch;
+/* unused harmony import specifier */ var factories_compareTypes;
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -16383,13 +16433,13 @@ function makeBuilder(options) {
     return builder;
 }
 function factories_vectorFromArray(init, type) {
-    if (init instanceof Data || init instanceof Vector || init.type instanceof dtypes.DataType || ArrayBuffer.isView(init)) {
-        return makeVector(init);
+    if (init instanceof factories_Data || init instanceof factories_Vector || init.type instanceof factories_dtypes.DataType || ArrayBuffer.isView(init)) {
+        return factories_makeVector(init);
     }
     const options = { type: type !== null && type !== void 0 ? type : inferType(init), nullValues: [null] };
     const chunks = [...builderThroughIterable(options)(init)];
     const vector = chunks.length === 1 ? chunks[0] : chunks.reduce((a, b) => a.concat(b));
-    if (dtypes.DataType.isDictionary(vector.type)) {
+    if (factories_dtypes.DataType.isDictionary(vector.type)) {
         return vector.memoize();
     }
     return vector;
@@ -16401,12 +16451,12 @@ function factories_vectorFromArray(init, type) {
  */
 function tableFromJSON(array) {
     const vector = factories_vectorFromArray(array);
-    const batch = new RecordBatch(new Schema(vector.type.children), vector.data[0]);
-    return new Table(batch);
+    const batch = new factories_RecordBatch(new factories_Schema(vector.type.children), vector.data[0]);
+    return new factories_Table(batch);
 }
 function inferType(value) {
     if (value.length === 0) {
-        return new dtypes.Null;
+        return new factories_dtypes.Null;
     }
     let nullsCount = 0;
     let arraysCount = 0;
@@ -16449,25 +16499,25 @@ function inferType(value) {
         throw new TypeError('Unable to infer Vector type from input values, explicit type declaration expected.');
     }
     if (numbersCount + nullsCount === value.length) {
-        return new dtypes.Float64;
+        return new factories_dtypes.Float64;
     }
     else if (stringsCount + nullsCount === value.length) {
-        return new dtypes.Dictionary(new dtypes.Utf8, new dtypes.Int32);
+        return new factories_dtypes.Dictionary(new factories_dtypes.Utf8, new factories_dtypes.Int32);
     }
     else if (bigintsCount + nullsCount === value.length) {
-        return new dtypes.Int64;
+        return new factories_dtypes.Int64;
     }
     else if (booleansCount + nullsCount === value.length) {
-        return new dtypes.Bool;
+        return new factories_dtypes.Bool;
     }
     else if (datesCount + nullsCount === value.length) {
-        return new dtypes.TimestampMillisecond;
+        return new factories_dtypes.TimestampMillisecond;
     }
     else if (arraysCount + nullsCount === value.length) {
         const array = value;
         const childType = inferType(array[array.findIndex((ary) => ary != null)]);
-        if (array.every((ary) => ary == null || compareTypes(childType, inferType(ary)))) {
-            return new dtypes.List(new Field('', childType, true));
+        if (array.every((ary) => ary == null || factories_compareTypes(childType, inferType(ary)))) {
+            return new factories_dtypes.List(new factories_Field('', childType, true));
         }
     }
     else if (objectsCount + nullsCount === value.length) {
@@ -16476,11 +16526,11 @@ function inferType(value) {
             for (const key of Object.keys(row)) {
                 if (!fields.has(key) && row[key] != null) {
                     // use the type inferred for the first instance of a found key
-                    fields.set(key, new Field(key, inferType([row[key]]), true));
+                    fields.set(key, new factories_Field(key, inferType([row[key]]), true));
                 }
             }
         }
-        return new dtypes.Struct([...fields.values()]);
+        return new factories_dtypes.Struct([...fields.values()]);
     }
     throw new TypeError('Unable to infer Vector type from input values, explicit type declaration expected.');
 }
@@ -16555,29 +16605,29 @@ function builderThroughAsyncIterable(options) {
     const { ['highWaterMark']: highWaterMark = queueingStrategy !== 'bytes' ? Number.POSITIVE_INFINITY : Math.pow(2, 14) } = options;
     const sizeProperty = queueingStrategy !== 'bytes' ? 'length' : 'byteLength';
     return function (source) {
-        return __asyncGenerator(this, arguments, function* () {
+        return factories_asyncGenerator(this, arguments, function* () {
             var _a, e_1, _b, _c;
             let numChunks = 0;
             const builder = makeBuilder(options);
             try {
-                for (var _d = true, source_1 = __asyncValues(source), source_1_1; source_1_1 = yield __await(source_1.next()), _a = source_1_1.done, !_a; _d = true) {
+                for (var _d = true, source_1 = factories_asyncValues(source), source_1_1; source_1_1 = yield factories_await(source_1.next()), _a = source_1_1.done, !_a; _d = true) {
                     _c = source_1_1.value;
                     _d = false;
                     const value = _c;
                     if (builder.append(value)[sizeProperty] >= highWaterMark) {
-                        ++numChunks && (yield yield __await(builder.toVector()));
+                        ++numChunks && (yield yield factories_await(builder.toVector()));
                     }
                 }
             }
             catch (e_1_1) { e_1 = { error: e_1_1 }; }
             finally {
                 try {
-                    if (!_d && !_a && (_b = source_1.return)) yield __await(_b.call(source_1));
+                    if (!_d && !_a && (_b = source_1.return)) yield factories_await(_b.call(source_1));
                 }
                 finally { if (e_1) throw e_1.error; }
             }
             if (builder.finish().length > 0 || numChunks === 0) {
-                yield yield __await(builder.toVector());
+                yield yield factories_await(builder.toVector());
             }
         });
     };
@@ -16585,7 +16635,7 @@ function builderThroughAsyncIterable(options) {
 
 //# sourceMappingURL=factories.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/node/builder.mjs
+;// ./node_modules/apache-arrow/io/node/builder.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -16657,7 +16707,7 @@ class BuilderDuplex extends external_node_stream_.Duplex {
 
 //# sourceMappingURL=builder.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/node/reader.mjs
+;// ./node_modules/apache-arrow/io/node/reader.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -16746,7 +16796,7 @@ class RecordBatchReaderDuplex extends external_node_stream_.Duplex {
 
 //# sourceMappingURL=reader.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/node/writer.mjs
+;// ./node_modules/apache-arrow/io/node/writer.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -16824,7 +16874,7 @@ class RecordBatchWriterDuplex extends external_node_stream_.Duplex {
 
 //# sourceMappingURL=writer.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/whatwg/iterable.mjs
+;// ./node_modules/apache-arrow/io/whatwg/iterable.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -16916,7 +16966,7 @@ function asyncIterableAsReadableDOMStream(source, options) {
 
 //# sourceMappingURL=iterable.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/whatwg/builder.mjs
+;// ./node_modules/apache-arrow/io/whatwg/builder.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -17001,7 +17051,7 @@ class BuilderTransform {
 
 //# sourceMappingURL=builder.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/whatwg/reader.mjs
+;// ./node_modules/apache-arrow/io/whatwg/reader.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -17059,7 +17109,7 @@ function recordBatchReaderThroughDOMStream(writableStrategy, readableStrategy) {
 
 //# sourceMappingURL=reader.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/io/whatwg/writer.mjs
+;// ./node_modules/apache-arrow/io/whatwg/writer.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -17112,7 +17162,9 @@ function recordBatchWriterThroughDOMStream(writableStrategy, readableStrategy) {
 
 //# sourceMappingURL=writer.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/ipc/serialization.mjs
+;// ./node_modules/apache-arrow/ipc/serialization.mjs
+/* unused harmony import specifier */ var serialization_RecordBatchStreamWriter;
+/* unused harmony import specifier */ var serialization_RecordBatchFileWriter;
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -17139,9 +17191,9 @@ function tableFromIPC(input) {
         return reader.then((reader) => tableFromIPC(reader));
     }
     if (reader.isAsync()) {
-        return reader.readAll().then((xs) => new table_Table(xs));
+        return reader.readAll().then((xs) => new Table(xs));
     }
-    return new table_Table(reader.readAll());
+    return new Table(reader.readAll());
 }
 /**
  * Serialize a {@link Table} to the IPC format. This function is a convenience
@@ -17153,14 +17205,14 @@ function tableFromIPC(input) {
  */
 function tableToIPC(table, type = 'stream', compressionType = null) {
     const writerOptions = { compressionType };
-    return (type === 'stream' ? RecordBatchStreamWriter : RecordBatchFileWriter)
+    return (type === 'stream' ? serialization_RecordBatchStreamWriter : serialization_RecordBatchFileWriter)
         .writeAll(table, writerOptions)
         .toUint8Array(true);
 }
 
 //# sourceMappingURL=serialization.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/Arrow.dom.mjs
+;// ./node_modules/apache-arrow/Arrow.dom.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -17191,14 +17243,14 @@ RecordBatchReader['throughDOM'] = recordBatchReaderThroughDOMStream;
 RecordBatchFileReader['throughDOM'] = recordBatchReaderThroughDOMStream;
 RecordBatchStreamReader['throughDOM'] = recordBatchReaderThroughDOMStream;
 RecordBatchWriter['throughDOM'] = recordBatchWriterThroughDOMStream;
-writer_RecordBatchFileWriter['throughDOM'] = recordBatchWriterThroughDOMStream;
-writer_RecordBatchStreamWriter['throughDOM'] = recordBatchWriterThroughDOMStream;
+RecordBatchFileWriter['throughDOM'] = recordBatchWriterThroughDOMStream;
+RecordBatchStreamWriter['throughDOM'] = recordBatchWriterThroughDOMStream;
 
 
 
 //# sourceMappingURL=Arrow.dom.mjs.map
 
-;// CONCATENATED MODULE: ./node_modules/apache-arrow/Arrow.node.mjs
+;// ./node_modules/apache-arrow/Arrow.node.mjs
 // Licensed to the Apache Software Foundation (ASF) under one
 // or more contributor license agreements.  See the NOTICE file
 // distributed with this work for additional information
@@ -17232,6 +17284,6 @@ RecordBatchWriter['throughNode'] = recordBatchWriterThroughNodeStream;
 //# sourceMappingURL=Arrow.node.mjs.map
 
 
-/***/ })
+/***/ }
 
 };

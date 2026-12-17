@@ -1,11 +1,15 @@
-import { createRequire as __WEBPACK_EXTERNAL_createRequire } from "module";
-var __webpack_exports__ = {};
+import "child_process";
+import { join as __WEBPACK_EXTERNAL_MODULE_path_join__ } from "path";
+import { appendFileSync as __WEBPACK_EXTERNAL_MODULE_fs_appendFileSync__, mkdirSync as __WEBPACK_EXTERNAL_MODULE_fs_mkdirSync__, readFileSync as __WEBPACK_EXTERNAL_MODULE_fs_readFileSync__, renameSync as __WEBPACK_EXTERNAL_MODULE_fs_renameSync__, unlinkSync as __WEBPACK_EXTERNAL_MODULE_fs_unlinkSync__, writeFileSync as __WEBPACK_EXTERNAL_MODULE_fs_writeFileSync__ } from "fs";
 
-;// CONCATENATED MODULE: external "child_process"
-const external_child_process_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("child_process");
-;// CONCATENATED MODULE: external "path"
-const external_path_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("path");
-;// CONCATENATED MODULE: ./src/poller/spawn.ts
+;// external "child_process"
+
+;// external "path"
+
+;// ./src/poller/spawn.ts
+/* unused harmony import specifier */ var spawn;
+/* unused harmony import specifier */ var path;
+/* unused harmony import specifier */ var POLL_INTERVAL_SECONDS;
 /**
  * Poller Process Spawning
  *
@@ -54,7 +58,7 @@ function spawnPoller(token, diagnosticsEnabled) {
     }
 }
 
-;// CONCATENATED MODULE: ./src/types.ts
+;// ./src/types.ts
 /**
  * Boundary types for github-api-usage-monitor v1
  * Generated from spec/spec.json
@@ -68,14 +72,14 @@ function spawnPoller(token, diagnosticsEnabled) {
 const types_POLL_INTERVAL_SECONDS = 30;
 const STATE_DIR_NAME = 'github-api-usage-monitor';
 const STATE_FILE_NAME = 'state.json';
-const types_PID_FILE_NAME = 'poller.pid';
+const PID_FILE_NAME = 'poller.pid';
 const POLL_LOG_FILE_NAME = 'poll-log.jsonl';
 /** Timeout for fetch requests to GitHub API (milliseconds) */
 const FETCH_TIMEOUT_MS = 10000;
 /** Maximum poller lifetime as defense-in-depth (6 hours in milliseconds) */
 const MAX_LIFETIME_MS = 6 * 60 * 60 * 1000;
 
-;// CONCATENATED MODULE: ./src/buckets.ts
+;// ./src/buckets.ts
 /**
  * Rate-limit bucket policy.
  *
@@ -88,7 +92,7 @@ function isIgnoredRateLimitBucket(name) {
     return IGNORED_RATE_LIMIT_BUCKETS.has(name);
 }
 
-;// CONCATENATED MODULE: ./src/utils.ts
+;// ./src/utils.ts
 /**
  * Checks if input is an object and not null.
  */
@@ -115,11 +119,11 @@ function parseBooleanFlag(raw) {
 /**
  * Returns a promise that resolves after the given milliseconds.
  */
-function utils_sleep(ms) {
+function sleep(ms) {
     return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-;// CONCATENATED MODULE: ./src/github.ts
+;// ./src/github.ts
 /**
  * GitHub API Client
  * Layer: infra
@@ -287,7 +291,7 @@ function parseRateLimitResponse(raw) {
     return null;
 }
 
-;// CONCATENATED MODULE: ./src/reducer.ts
+;// ./src/reducer.ts
 /**
  * Reducer
  * Layer: core
@@ -523,9 +527,11 @@ function markStopped(state) {
     };
 }
 
-;// CONCATENATED MODULE: external "fs"
-const external_fs_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("fs");
-;// CONCATENATED MODULE: ./src/paths.ts
+;// external "fs"
+
+;// ./src/paths.ts
+/* unused harmony import specifier */ var paths_path;
+/* unused harmony import specifier */ var paths_PID_FILE_NAME;
 /**
  * Path Resolver
  * Layer: infra
@@ -547,18 +553,18 @@ const external_fs_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta
  *
  * @throws Error if RUNNER_TEMP is not set
  */
-function paths_getStateDir() {
+function getStateDir() {
     const runnerTemp = process.env['RUNNER_TEMP'];
     if (!runnerTemp) {
         throw new Error('RUNNER_TEMP environment variable is not set');
     }
-    return external_path_namespaceObject.join(runnerTemp, STATE_DIR_NAME);
+    return __WEBPACK_EXTERNAL_MODULE_path_join__(runnerTemp, STATE_DIR_NAME);
 }
 /**
  * Returns the absolute path to state.json
  */
 function getStatePath() {
-    return external_path_namespaceObject.join(paths_getStateDir(), STATE_FILE_NAME);
+    return __WEBPACK_EXTERNAL_MODULE_path_join__(getStateDir(), STATE_FILE_NAME);
 }
 // -----------------------------------------------------------------------------
 // Port: paths.pidPath
@@ -566,8 +572,8 @@ function getStatePath() {
 /**
  * Returns the absolute path to poller.pid
  */
-function paths_getPidPath() {
-    return path.join(paths_getStateDir(), PID_FILE_NAME);
+function getPidPath() {
+    return paths_path.join(getStateDir(), paths_PID_FILE_NAME);
 }
 // -----------------------------------------------------------------------------
 // Port: paths.pollLogPath
@@ -575,8 +581,8 @@ function paths_getPidPath() {
 /**
  * Returns the absolute path to poll-log.jsonl
  */
-function paths_getPollLogPath() {
-    return external_path_namespaceObject.join(paths_getStateDir(), POLL_LOG_FILE_NAME);
+function getPollLogPath() {
+    return __WEBPACK_EXTERNAL_MODULE_path_join__(getStateDir(), POLL_LOG_FILE_NAME);
 }
 // -----------------------------------------------------------------------------
 // Helpers
@@ -585,10 +591,14 @@ function paths_getPollLogPath() {
  * Returns the path for atomic write temporary file
  */
 function getStateTmpPath() {
-    return external_path_namespaceObject.join(paths_getStateDir(), `${STATE_FILE_NAME}.tmp`);
+    return __WEBPACK_EXTERNAL_MODULE_path_join__(getStateDir(), `${STATE_FILE_NAME}.tmp`);
 }
 
-;// CONCATENATED MODULE: ./src/state.ts
+;// ./src/state.ts
+/* unused harmony import specifier */ var fs;
+/* unused harmony import specifier */ var state_getStateDir;
+/* unused harmony import specifier */ var state_getPidPath;
+/* unused harmony import specifier */ var state_sleep;
 /**
  * State Manager
  * Layer: core
@@ -610,7 +620,7 @@ function getStateTmpPath() {
 function readState() {
     const statePath = getStatePath();
     try {
-        const content = external_fs_namespaceObject.readFileSync(statePath, 'utf-8');
+        const content = __WEBPACK_EXTERNAL_MODULE_fs_readFileSync__(statePath, 'utf-8');
         const parsed = JSON.parse(content);
         if (!isValidState(parsed)) {
             return {
@@ -645,23 +655,23 @@ function readState() {
  * @param state - State to persist
  */
 function writeState(state) {
-    const stateDir = paths_getStateDir();
+    const stateDir = getStateDir();
     const statePath = getStatePath();
     const tmpPath = getStateTmpPath();
     try {
         // Ensure directory exists
-        external_fs_namespaceObject.mkdirSync(stateDir, { recursive: true });
+        __WEBPACK_EXTERNAL_MODULE_fs_mkdirSync__(stateDir, { recursive: true });
         // Write to temp file
         const content = JSON.stringify(state, null, 2);
-        external_fs_namespaceObject.writeFileSync(tmpPath, content, 'utf-8');
+        __WEBPACK_EXTERNAL_MODULE_fs_writeFileSync__(tmpPath, content, 'utf-8');
         // Atomic rename
-        external_fs_namespaceObject.renameSync(tmpPath, statePath);
+        __WEBPACK_EXTERNAL_MODULE_fs_renameSync__(tmpPath, statePath);
         return { success: true };
     }
     catch (err) {
         // Clean up temp file on failure to prevent orphaned files
         try {
-            external_fs_namespaceObject.unlinkSync(tmpPath);
+            __WEBPACK_EXTERNAL_MODULE_fs_unlinkSync__(tmpPath);
         }
         catch {
             // Ignore cleanup errors - file may not exist
@@ -761,8 +771,8 @@ function isValidBucketState(value) {
  * Writes the poller PID to disk.
  */
 function writePid(pid) {
-    const pidPath = getPidPath();
-    const stateDir = getStateDir();
+    const pidPath = state_getPidPath();
+    const stateDir = state_getStateDir();
     try {
         fs.mkdirSync(stateDir, { recursive: true });
         fs.writeFileSync(pidPath, String(pid), 'utf-8');
@@ -780,7 +790,7 @@ function writePid(pid) {
  * Reads the poller PID from disk.
  */
 function readPid() {
-    const pidPath = getPidPath();
+    const pidPath = state_getPidPath();
     try {
         const content = fs.readFileSync(pidPath, 'utf-8');
         const pid = parseInt(content.trim(), 10);
@@ -794,7 +804,7 @@ function readPid() {
  * Removes the PID file.
  */
 function removePid() {
-    const pidPath = getPidPath();
+    const pidPath = state_getPidPath();
     try {
         fs.unlinkSync(pidPath);
     }
@@ -826,7 +836,7 @@ async function verifyPollerStartup(timeoutMs = STARTUP_TIMEOUT_MS) {
         if (result.success && result.state.poller_started_at_ts !== null) {
             return { success: true };
         }
-        await sleep(STARTUP_CHECK_INTERVAL_MS);
+        await state_sleep(STARTUP_CHECK_INTERVAL_MS);
     }
     return {
         success: false,
@@ -834,7 +844,9 @@ async function verifyPollerStartup(timeoutMs = STARTUP_TIMEOUT_MS) {
     };
 }
 
-;// CONCATENATED MODULE: ./src/poll-log.ts
+;// ./src/poll-log.ts
+/* unused harmony import specifier */ var poll_log_fs;
+/* unused harmony import specifier */ var poll_log_getPollLogPath;
 /**
  * Poll Log
  * Layer: infra
@@ -862,7 +874,7 @@ async function verifyPollerStartup(timeoutMs = STARTUP_TIMEOUT_MS) {
 function appendPollLogEntry(entry) {
     try {
         const line = JSON.stringify(entry) + '\n';
-        external_fs_namespaceObject.appendFileSync(paths_getPollLogPath(), line, 'utf-8');
+        __WEBPACK_EXTERNAL_MODULE_fs_appendFileSync__(getPollLogPath(), line, 'utf-8');
     }
     catch {
         // Diagnostic-only — never disrupt the poller
@@ -877,10 +889,10 @@ function appendPollLogEntry(entry) {
  */
 function readPollLog() {
     try {
-        const path = getPollLogPath();
-        if (!fs.existsSync(path))
+        const path = poll_log_getPollLogPath();
+        if (!poll_log_fs.existsSync(path))
             return [];
-        const content = fs.readFileSync(path, 'utf-8');
+        const content = poll_log_fs.readFileSync(path, 'utf-8');
         return content
             .split('\n')
             .filter(Boolean)
@@ -891,7 +903,7 @@ function readPollLog() {
     }
 }
 
-;// CONCATENATED MODULE: ./src/poller/rate-limit-control.ts
+;// ./src/poller/rate-limit-control.ts
 /**
  * Rate Limit Control
  * Layer: poller
@@ -1011,7 +1023,7 @@ function buildRateLimitErrorEntry(event, pollNumber, timestamp, decision) {
     };
 }
 
-;// CONCATENATED MODULE: ./src/poller/perform-poll.ts
+;// ./src/poller/perform-poll.ts
 /**
  * Single Poll Orchestration
  *
@@ -1103,7 +1115,7 @@ async function performPoll(state, token, diagnosticsEnabled, controlState) {
     };
 }
 
-;// CONCATENATED MODULE: ./src/poller/sleep-plan.ts
+;// ./src/poller/sleep-plan.ts
 /**
  * Adaptive Sleep Planning
  *
@@ -1178,7 +1190,7 @@ function applyDebounce(plan, debounceMs) {
     };
 }
 
-;// CONCATENATED MODULE: ./src/poller/loop.ts
+;// ./src/poller/loop.ts
 /**
  * Poller Main Loop & Entry Point
  *
@@ -1288,7 +1300,7 @@ async function runPollerLoop(token, intervalSeconds, diagnosticsEnabled, deps = 
             const rawPlan = computeSleepPlan(state, intervalSeconds * 1000, Math.floor(deps.now() / 1000));
             const plan = applyDebounce(rawPlan, POLL_DEBOUNCE_MS);
             const gatedPlan = applyRateLimitGate(plan, controlState, deps.now());
-            await utils_sleep(gatedPlan.sleepMs);
+            await sleep(gatedPlan.sleepMs);
             const pollResult = await deps.performPoll(state, token, diagnosticsEnabled, controlState);
             state = pollResult.state;
             controlState = pollResult.control_state;
@@ -1303,7 +1315,7 @@ async function runPollerLoop(token, intervalSeconds, diagnosticsEnabled, deps = 
                 const nowMs = deps.now();
                 const blocked = controlState.blocked_until_ms !== null && controlState.blocked_until_ms > nowMs;
                 if (!blocked) {
-                    await utils_sleep(gatedPlan.burstGapMs);
+                    await sleep(gatedPlan.burstGapMs);
                     const burstResult = await deps.performPoll(state, token, diagnosticsEnabled, controlState);
                     state = burstResult.state;
                     controlState = burstResult.control_state;
@@ -1321,7 +1333,7 @@ async function runPollerLoop(token, intervalSeconds, diagnosticsEnabled, deps = 
             const message = error instanceof Error ? error.message : String(error);
             console.error(`Poller loop error: ${message}`);
             // Avoid a tight loop; fall back to the base interval before trying again.
-            await utils_sleep(intervalSeconds * 1000);
+            await sleep(intervalSeconds * 1000);
         }
     }
 }
@@ -1344,7 +1356,7 @@ async function main() {
     await runPollerLoop(token, interval, diagnosticsEnabled);
 }
 
-;// CONCATENATED MODULE: ./src/poller/index.ts
+;// ./src/poller/index.ts
 
 
 
@@ -1352,7 +1364,7 @@ async function main() {
 
 
 
-;// CONCATENATED MODULE: ./src/poller.ts
+;// ./src/poller.ts
 /**
  * Poller Process — Barrel Re-export
  *
@@ -1361,7 +1373,7 @@ async function main() {
  */
 
 
-;// CONCATENATED MODULE: ./src/poller-entry.ts
+;// ./src/poller-entry.ts
 /**
  * Poller Entry Point
  *
