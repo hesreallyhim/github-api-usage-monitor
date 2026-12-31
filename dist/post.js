@@ -8105,6 +8105,21 @@ module.exports = () => cached;
 
 /***/ },
 
+/***/ 77655
+(module) {
+
+
+
+// eslint-disable-next-line no-extra-parens, no-empty-function
+const cached = /** @type {import('.').AsyncGeneratorFunctionConstructor} */ (async function* () {}.constructor);
+
+/** @type {import('.')} */
+module.exports = () => cached;
+
+
+
+/***/ },
+
 /***/ 97329
 (__unused_webpack_module, exports) {
 
@@ -21387,7 +21402,7 @@ module.exports = () => cached;
 
 
 
-var undefined;
+var undefined; // eslint-disable-line no-unassigned-vars
 
 var $Object = __nccwpck_require__(95399);
 
@@ -21406,15 +21421,6 @@ var min = __nccwpck_require__(41017);
 var pow = __nccwpck_require__(56947);
 var round = __nccwpck_require__(42621);
 var sign = __nccwpck_require__(30156);
-
-var $Function = Function;
-
-// eslint-disable-next-line consistent-return
-var getEvalledConstructor = function (expressionSyntax) {
-	try {
-		return $Function('"use strict"; return (' + expressionSyntax + ').constructor;')();
-	} catch (e) {}
-};
 
 var $gOPD = __nccwpck_require__(33170);
 var $defineProperty = __nccwpck_require__(79094);
@@ -21481,7 +21487,7 @@ var INTRINSICS = {
 	'%Float32Array%': typeof Float32Array === 'undefined' ? undefined : Float32Array,
 	'%Float64Array%': typeof Float64Array === 'undefined' ? undefined : Float64Array,
 	'%FinalizationRegistry%': typeof FinalizationRegistry === 'undefined' ? undefined : FinalizationRegistry,
-	'%Function%': $Function,
+	'%Function%': Function,
 	'%GeneratorFunction%': needsEval,
 	'%Int8Array%': typeof Int8Array === 'undefined' ? undefined : Int8Array,
 	'%Int16Array%': typeof Int16Array === 'undefined' ? undefined : Int16Array,
@@ -21547,14 +21553,18 @@ if (getProto) {
 	}
 }
 
+var getAsyncFunction = __nccwpck_require__(51491);
+var getGeneratorFunction = __nccwpck_require__(47228);
+var getAsyncGeneratorFunction = __nccwpck_require__(77655);
+
 var doEval = function doEval(name) {
 	var value;
 	if (name === '%AsyncFunction%') {
-		value = getEvalledConstructor('async function () {}');
+		value = getAsyncFunction() || void undefined;
 	} else if (name === '%GeneratorFunction%') {
-		value = getEvalledConstructor('function* () {}');
+		value = getGeneratorFunction() || void undefined;
 	} else if (name === '%AsyncGeneratorFunction%') {
-		value = getEvalledConstructor('async function* () {}');
+		value = getAsyncGeneratorFunction() || void undefined;
 	} else if (name === '%AsyncGenerator%') {
 		var fn = doEval('%AsyncGeneratorFunction%');
 		if (fn) {
@@ -21696,7 +21706,7 @@ module.exports = function GetIntrinsic(name, allowMissing) {
 	var intrinsicBaseName = parts.length > 0 ? parts[0] : '';
 
 	var intrinsic = getBaseIntrinsic('%' + intrinsicBaseName + '%', allowMissing);
-	var intrinsicRealName = intrinsic.name;
+	var intrinsicRealName;
 	var value = intrinsic.value;
 	var skipFurtherCaching = false;
 
@@ -21742,11 +21752,12 @@ module.exports = function GetIntrinsic(name, allowMissing) {
 				// By convention, when a data property is converted to an accessor
 				// property to emulate a data property that does not suffer from
 				// the override mistake, that accessor's getter is marked with
-				// an `originalValue` property. Here, when we detect this, we
+				// an `originalValue` property (or, in node's `--frozen-intrinsics`,
+				// an own `value` property). Here, when we detect this, we
 				// uphold the illusion by pretending to see that original data
 				// property, i.e., returning the value rather than the getter
 				// itself.
-				if (isOwn && 'get' in desc && !('originalValue' in desc.get)) {
+				if (isOwn && 'get' in desc && !('originalValue' in desc.get) && !hasOwn(desc.get, 'value')) {
 					value = desc.get;
 				} else {
 					value = value[part];
@@ -23745,6 +23756,15 @@ class HttpsProxyAgent extends agent_base_1.Agent {
             }
             return socket;
         }
+        // Only an error response can be passed on to the HTTP client below.
+        // For an `https:` target, the client expects a response from the
+        // target server over TLS, so replaying anything else (a redirect, a
+        // 2xx, or a 1xx followed by another response) would let the proxy
+        // answer in place of the server, without a certificate check.
+        if (opts.secureEndpoint && !isErrorStatus(connect.statusCode)) {
+            socket.destroy();
+            throw new Error(`Unexpected proxy CONNECT response status: ${connect.statusCode}`);
+        }
         // Some other status code that's not 200... need to re-play the HTTP
         // header "data" events onto the socket once the HTTP machinery is
         // attached so that the node core `http` can parse and handle the
@@ -23773,6 +23793,9 @@ class HttpsProxyAgent extends agent_base_1.Agent {
 }
 HttpsProxyAgent.protocols = ['http', 'https'];
 exports.HttpsProxyAgent = HttpsProxyAgent;
+function isErrorStatus(statusCode) {
+    return statusCode >= 400 && statusCode <= 599;
+}
 function resume(socket) {
     socket.resume();
 }
